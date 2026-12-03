@@ -18,15 +18,15 @@ print(df.isna().sum())
 df = df.drop_duplicates(subset=["city", "scraped_at"])
 
 # 2. Temperature: "84 °F" -> 84.0 (missing or "Not available" becomes NaN)
-df["temperature"] = df["temperature"].str.replace("____", "")  # TODO: what text do you remove?
+df["temperature"] = df["temperature"].str.replace(" °F", "")  
 df["temperature"] = pd.to_numeric(df["temperature"], errors="coerce")
 
 # 3. Wind: "8 mph" -> 8.0 (missing or "Not available" becomes NaN)
-df["wind"] = df["wind"].str.replace("____", "")  # TODO: what text do you remove?
+df["wind"] = df["wind"].str.replace(" mph", "")  
 df["wind"] = pd.to_numeric(df["wind"], errors="coerce")
 
 # 4. Drop rows with no temperature, since temperature is what we are studying
-df = df.dropna(subset=["____"])  # TODO: which column must have a value?
+df = df.dropna(subset=["temperature"])  
 
 # 5. Local time: "Thu 4:13 pm" -> hour of the day (0-23)
 df["local_time"] = df["local_time"].str.split(" ", n=1).str[1]   # drop the day: "4:13 pm"
