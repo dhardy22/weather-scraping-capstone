@@ -29,6 +29,21 @@ try:
         print("\nWarmest cities in the afternoon:")
         print(warmest.head())
 
+        # Compare time of day WITHIN each continent, so geography doesn't mix into the result
+        sql_statement = """
+        SELECT continent, time_of_day,
+               ROUND(AVG(temperature), 1) AS avg_temp,
+               COUNT(*) AS num_cities
+        FROM clean_weather
+        GROUP BY continent, time_of_day
+        HAVING COUNT(*) >= 5
+        ORDER BY continent, time_of_day
+        """
+
+        by_continent = pd.read_sql_query(sql_statement, conn)
+        print("\nAverage temperature by continent and time of day:")
+        print(by_continent)
+
     conn.close()
 
 except sqlite3.Error as e:
