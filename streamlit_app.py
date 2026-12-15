@@ -6,6 +6,13 @@ import streamlit as st
 
 DB_FILE = "data/weather.db"
 TIME_ORDER = ["night", "morning", "afternoon", "evening"]
+# One fixed color per time of day, used in every chart
+TIME_COLORS = {
+    "night": "#1f3b73",      # dark navy
+    "morning": "#36a614",    # green
+    "afternoon": "#e8702a",  # orange
+    "evening": "#7b4fa0",    # purple
+}
 CONTINENT_NAMES = {
     "africa": "Africa",
     "asia": "Asia",
@@ -29,13 +36,23 @@ def load_data():
 df = load_data()
 
 # ---------- Page title and instructions ----------
-st.set_page_config(page_title="World Weather by Time of Day", layout="wide")
+st.set_page_config(page_title="World Weather by Time of Day", page_icon="🌍", layout="wide")
 st.title("How does temperature relate to the local time of day?")
 st.markdown(
     "Current weather for 606 world cities, scraped from timeanddate.com on Dec 3, 2026. "
     "Every city was scraped at the same moment, so each city is at a different local time of day."
 )
 st.markdown("**How to use:** pick continents and a temperature range in the sidebar. All charts update to match.")
+
+# ---------- Key findings (based on all 606 cities) ----------
+st.info(
+    "**Key findings**\n\n"
+    "- Within a continent, temperature mostly follows the daily cycle: "
+    "4 of 6 continents are warmer in the afternoon and cooler toward evening and night (chart 3).\n"
+    "- Comparing all cities at once is misleading, because each time of day is mostly one part of the world (chart 1).\n"
+    "- This is one snapshot, so each time-of-day group holds different cities. "
+    "Scraping the same cities at several times would give a cleaner answer."
+)
 
 # ---------- Sidebar filters ----------
 st.sidebar.header("Filter Options")
@@ -65,7 +82,7 @@ with col1:
 with col2:
     st.metric("Average temperature", f"{filtered_df['temperature'].mean():.1f} °F")
 with col3:
-    st.metric("Warmest city", warmest["city"], f"{warmest['temperature']:.0f} °F")
+    st.metric("Warmest city", f"{warmest['city']}, {warmest['temperature']:.0f} °F")
 
 # ---------- Chart 1: average temperature by time of day ----------
 st.subheader("1. Average temperature by time of day")
@@ -74,10 +91,13 @@ chart1 = px.bar(
     by_time,
     x="time_of_day",
     y="temperature",
+    color="time_of_day",
+    color_discrete_map=TIME_COLORS,
     category_orders={"time_of_day": TIME_ORDER},
     labels={"time_of_day": "Local time of day", "temperature": "Average temperature (°F)"},
     text="temperature",
 )
+chart1.update_layout(showlegend=False)  # the x-axis already names each bar
 st.plotly_chart(chart1)
 st.caption(
     "Careful: with all continents selected, each time-of-day group is mostly one part of the world, "
@@ -91,6 +111,7 @@ chart2 = px.scatter(
     x="local_hour",
     y="temperature",
     color="continent",
+    color_discrete_sequence=px.colors.qualitative.Bold,  # 6 clearly different colors
     hover_name="city",
     labels={"local_hour": "Local hour (0-23)", "temperature": "Temperature (°F)", "continent": "Continent"},
 )
@@ -112,6 +133,7 @@ chart3 = px.bar(
     y="mean",
     color="time_of_day",
     barmode="group",
+    color_discrete_map=TIME_COLORS,
     category_orders={"time_of_day": TIME_ORDER},
     labels={"continent": "Continent", "mean": "Average temperature (°F)", "time_of_day": "Time of day"},
     hover_data=["count"],
