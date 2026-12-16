@@ -4,7 +4,7 @@ Code the Dream, Python 100 web scraping capstone.
 
 **Question:** How does current temperature relate to the local time of day in cities around the world?
 
-The project scrapes current weather for world cities, cleans the data, and (in later weeks) stores it in SQLite and shows it in a Streamlit dashboard.
+The project scrapes current weather for world cities, cleans the data, stores it in a SQLite database, and (in a later week) shows it in a Streamlit dashboard.
 
 ## Data source and ethics
 
@@ -37,6 +37,11 @@ Google Chrome must be installed. WebDriver Manager downloads the matching driver
    python clean_weather.py
    ```
    Prints the data before and after cleaning, then saves `data/clean_weather.csv`.
+3. Load the data into SQLite:
+   ```
+   python load_weather_db.py
+   ```
+   Creates `data/weather.db` with two tables, `raw_weather` and `clean_weather`, one for each CSV. It prints the row count of each table and a sample query: the warmest cities where it is currently afternoon. The database is rebuilt from the CSVs on every run, so it is not stored in the repo.
 
 ## Cleaning steps
 
@@ -44,6 +49,7 @@ Google Chrome must be installed. WebDriver Manager downloads the matching driver
 - Convert temperature (`"84 °F"`) and wind (`"8 mph"`) from text to numbers. Missing values and "Not available" become empty.
 - Drop rows with no temperature.
 - Turn local time (`"Thu 4:13 pm"`) into the hour of the day (0-23), then group hours into night, morning, afternoon, and evening.
+  The groups are 6-hour blocks: night is 0-5 (midnight to 6 am), morning 6-11, afternoon 12-17 (noon to 6 pm), and evening 18-23. In the code these are the `pd.cut` bin edges `[-1, 5, 11, 17, 23]`; the first edge is -1 so that hour 0 (midnight) is included in night.
 
 ## Project files
 
@@ -53,4 +59,6 @@ Google Chrome must be installed. WebDriver Manager downloads the matching driver
 | `clean_weather.py` | Loads the raw CSV into pandas, cleans it, and shows before/after |
 | `data/raw_weather.csv` | Raw scraped data (created by the scraper) |
 | `data/clean_weather.csv` | Cleaned data (created by the cleaning script) |
+| `load_weather_db.py` | Loads both CSVs into SQLite tables and runs a sample query |
+| `data/weather.db` | SQLite database (created by the loader, not committed) |
 | `requirements.txt` | Python packages |
