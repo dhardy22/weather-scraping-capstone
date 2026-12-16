@@ -1,0 +1,607 @@
+city,continent,condition,temperature,wind,local_time,scraped_at,local_hour,time_of_day
+Abidjan,africa,Scattered clouds. Warm,84.0,8.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Accra,africa,Sunny. Warm,88.0,13.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Addis Ababa,africa,Passing clouds. Mild,68.0,9.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Algiers,africa,Passing clouds. Mild,66.0,16.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Antananarivo,africa,Thundershowers. Partly cloudy,75.0,12.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Asmara,africa,Clear. Warm,86.0,5.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Bamako,africa,Passing clouds. Hot,91.0,10.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Bangui,africa,Passing clouds. Warm,86.0,5.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Banjul,africa,Sunny. Pleasantly warm,86.0,14.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Bissau,africa,Clear. Hot,90.0,15.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Brazzaville,africa,Scattered clouds. Hot,91.0,6.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Bujumbura,africa,Partly sunny. Mild,72.0,0.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Cairo,africa,Clear. Mild,64.0,10.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Cape Town,africa,Sunny. Mild,68.0,22.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Casablanca,africa,Sunny. Mild,68.0,5.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Conakry,africa,Scattered clouds. Hot,90.0,9.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Dakar,africa,Passing clouds. Warm,84.0,14.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Dar es Salaam,africa,Passing clouds. Warm,84.0,13.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Djibouti,africa,Passing clouds. Warm,84.0,12.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Dodoma,africa,Passing clouds. Extremely hot,93.0,10.0,7:13 pm,2026-12-03 11:13:00,19,evening
+El Aaiún,africa,Clear. Pleasantly warm,81.0,3.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Freetown,africa,Scattered clouds. Hot,90.0,9.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Gaborone,africa,Warm,87.0,0.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Gitega,africa,Partly sunny. Mild,72.0,0.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Harare,africa,Scattered clouds. Hot,88.0,7.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Jamestown,africa,Warm,81.0,0.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Johannesburg,africa,Partly sunny. Mild,71.0,18.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Juba,africa,Partly sunny. Warm,77.0,7.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Kampala,africa,Partly sunny. Warm,84.0,0.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Khartoum,africa,Sunny. Mild,73.0,7.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Kigali,africa,Passing clouds. Mild,72.0,3.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Kinshasa,africa,Scattered clouds. Hot,91.0,6.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Lagos,africa,Partly sunny. Hot,89.0,18.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Libreville,africa,Passing clouds. Warm,88.0,8.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Lilongwe,africa,Thunderstorms. Partly sunny,84.0,13.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Lomé,africa,Passing clouds. Hot,90.0,12.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Luanda,africa,Passing clouds. Warm,84.0,15.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Lubumbashi,africa,Scattered clouds. Extremely hot,99.0,10.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Lusaka,africa,Scattered clouds. Extremely hot,99.0,10.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Malabo,africa,Scattered clouds. Warm,86.0,5.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Maputo,africa,Thunderstorms. Partly sunny,82.0,15.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Marion Island (Prince Edward Islands),africa,Scattered clouds. Cool,49.0,25.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Maseru,africa,Thunderstorms. Partly sunny,81.0,18.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Mbabane,africa,Partly sunny. Warm,84.0,8.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Mogadishu,africa,Scattered clouds. Hot,91.0,7.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Monrovia,africa,Partly sunny. Warm,88.0,9.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Moroni,africa,Passing clouds. Hot,90.0,14.0,7:13 pm,2026-12-03 11:13:00,19,evening
+N'Djamena,africa,Clear. Extremely hot,93.0,9.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Nairobi,africa,Scattered clouds. Warm,79.0,17.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Niamey,africa,Passing clouds. Extremely hot,97.0,7.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Nouakchott,africa,Sunny. Pleasantly warm,86.0,7.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Ouagadougou,africa,Overcast. Hot,92.0,22.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Port Louis,africa,Passing clouds. Mild,72.0,18.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Porto Novo,africa,Passing clouds. Hot,90.0,12.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Praia,africa,Passing clouds. Warm,82.0,16.0,3:13 pm,2026-12-03 11:13:00,15,afternoon
+Pretoria,africa,Warm,79.0,2.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Rabat,africa,Clear. Mild,66.0,5.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Saint-Denis,africa,Clear. Warm,77.0,9.0,8:13 pm,2026-12-03 11:13:00,20,evening
+São Tomé,africa,Scattered clouds. Warm,88.0,13.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Timbuktu,africa,Sunny. Pleasantly warm,86.0,14.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Tunis,africa,Scattered clouds. Refreshingly cool,61.0,8.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Victoria,africa,Passing clouds. Warm,84.0,7.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Windhoek,africa,Pleasantly warm,80.0,29.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Yamoussoukro,africa,Scattered clouds. Warm,84.0,8.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Yaoundé,africa,Partly sunny. Warm,86.0,5.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Abu Dhabi,asia,Clear. Pleasantly warm,86.0,7.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Aden,asia,Passing clouds. Warm,84.0,12.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Agra,asia,Fog. Mild,71.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Ahmedgarh,asia,Fog. Cool,60.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Almaty,asia,Snow flurries. Ice fog,25.0,3.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Amman,asia,Rain. Partly cloudy,50.0,9.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Anadyr,asia,Passing clouds. Cold,11.0,25.0,4:13 am,2026-12-03 11:13:00,4,night
+Ankara,asia,Light rain. Passing clouds,37.0,7.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Aqtobe,asia,Clear. Frigid,1.0,1.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Ashgabat,asia,Snow showers. Low clouds,33.0,2.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Astana,asia,Snow flurries. Passing clouds,-6.0,1.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Baku,asia,Overcast. Quite cool,43.0,2.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Balikpapan,asia,Overcast. Warm,83.0,9.0,12:13 am,2026-12-03 11:13:00,0,night
+Bandar Seri Begawan,asia,Passing clouds. Warm,79.0,2.0,12:13 am,2026-12-03 11:13:00,0,night
+Bandung,asia,Passing clouds. Warm,84.0,3.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Bangkok,asia,Passing clouds. Warm,86.0,3.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Beijing,asia,Clear. Chilly,36.0,8.0,12:13 am,2026-12-03 11:13:00,0,night
+Beirut,asia,Passing clouds. Cool,57.0,3.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Bengaluru,asia,Passing clouds. Mild,72.0,7.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Bhubaneshwar,asia,Fog. Mild,69.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Bishkek,asia,Overcast. Chilly,26.0,2.0,10:13 pm,2026-12-03 11:13:00,22,evening
+Chelyabinsk,asia,Clear. Frigid,0.0,1.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Chennai,asia,Passing clouds. Warm,82.0,12.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Chita,asia,Clear. Frigid,3.0,0.0,1:13 am,2026-12-03 11:13:00,1,night
+Chongqing,asia,Fog. Cool,59.0,6.0,12:13 am,2026-12-03 11:13:00,0,night
+Colombo,asia,Sprinkles. Overcast,78.0,2.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Damascus,asia,Passing clouds. Cool,54.0,23.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Delhi,asia,Fog. Cool,60.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Denpasar,asia,Passing clouds. Warm,82.0,2.0,12:13 am,2026-12-03 11:13:00,0,night
+Dhaka,asia,Clear. Mild,71.0,0.0,10:13 pm,2026-12-03 11:13:00,22,evening
+Dili,asia,Passing clouds. Warm,81.0,4.0,1:13 am,2026-12-03 11:13:00,1,night
+Doha,asia,Passing clouds. Warm,77.0,13.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Dubai,asia,Clear. Warm,84.0,6.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Dushanbe,asia,Fog. Cool,48.0,1.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Hanoi,asia,Passing clouds. Mild,75.0,5.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Ho Chi Minh,asia,Passing clouds. Warm,82.0,2.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Hong Kong,asia,Passing clouds. Warm,77.0,10.0,12:13 am,2026-12-03 11:13:00,0,night
+Hovd,asia,Clear. Cold,11.0,2.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Indore,asia,Passing clouds. Warm,77.0,,9:43 pm,2026-12-03 11:13:00,21,evening
+Irkutsk,asia,Snow flurries. Overcast,14.0,4.0,12:13 am,2026-12-03 11:13:00,0,night
+Islamabad,asia,Passing clouds. Mild,66.0,0.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Istanbul,asia,Passing clouds. Quite cool,43.0,20.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Jakarta,asia,Overcast. Warm,83.0,4.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Jayapura,asia,Overcast. Warm,80.0,0.0,1:13 am,2026-12-03 11:13:00,1,night
+Jerusalem,asia,Quite cool,51.0,,6:13 pm,2026-12-03 11:13:00,18,evening
+Kabul,asia,Scattered clouds. Refreshingly cool,59.0,4.0,8:43 pm,2026-12-03 11:13:00,20,evening
+Karachi,asia,Haze. Mild,70.0,7.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Kathmandu,asia,Passing clouds. Cool,52.0,3.0,9:58 pm,2026-12-03 11:13:00,21,evening
+Khatanga,asia,Overcast. Frigid,-3.0,4.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Kobe,asia,Partly cloudy. Cool,55.0,16.0,1:13 am,2026-12-03 11:13:00,1,night
+Kolkata,asia,Haze. Mild,73.0,8.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Komsomolsk-on-Amur,asia,Overcast. Frigid,-6.0,2.0,2:13 am,2026-12-03 11:13:00,2,night
+Krasnoyarsk,asia,Overcast. Frigid,-3.0,7.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Kuala Lumpur,asia,Passing clouds. Warm,77.0,1.0,12:13 am,2026-12-03 11:13:00,0,night
+Kuwait City,asia,Passing clouds. Mild,67.0,29.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Kyoto,asia,Partly cloudy. Cool,55.0,16.0,1:13 am,2026-12-03 11:13:00,1,night
+Lahore,asia,Fog. Cool,61.0,0.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Lhasa,asia,Passing clouds. Cool,52.0,3.0,12:13 am,2026-12-03 11:13:00,0,night
+Ludhiana,asia,Fog. Cool,60.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Madurai,asia,Fog. Warm,80.0,18.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Magadan,asia,Overcast. Frigid,7.0,11.0,3:13 am,2026-12-03 11:13:00,3,night
+Makassar,asia,Passing clouds. Warm,77.0,2.0,12:13 am,2026-12-03 11:13:00,0,night
+Makkah,asia,Clear. Warm,81.0,14.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Manado,asia,Passing clouds. Warm,77.0,2.0,12:13 am,2026-12-03 11:13:00,0,night
+Manama,asia,Passing clouds. Mild,75.0,21.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Manila,asia,Light rain. Overcast,78.0,0.0,12:13 am,2026-12-03 11:13:00,0,night
+Manokwari,asia,Passing clouds. Warm,80.0,11.0,1:13 am,2026-12-03 11:13:00,1,night
+Medina,asia,Clear. Mild,72.0,3.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Mumbai,asia,Haze. Warm,83.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Muscat,asia,Warm,79.0,27.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Nagoya,asia,Passing clouds. Cool,59.0,33.0,1:13 am,2026-12-03 11:13:00,1,night
+Naypyidaw,asia,Fog. Mild,70.0,0.0,10:43 pm,2026-12-03 11:13:00,22,evening
+New Delhi,asia,Fog. Cool,60.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Nicosia,asia,Passing clouds. Cool,54.0,9.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Norilsk,asia,Light snow. Overcast,-9.0,7.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Novosibirsk,asia,Clear. Frigid,-9.0,2.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Nusantara,asia,Passing clouds. Warm,81.0,7.0,12:13 am,2026-12-03 11:13:00,0,night
+Omsk,asia,Passing clouds. Frigid,1.0,4.0,10:13 pm,2026-12-03 11:13:00,22,evening
+Oral,asia,Light snow. Passing clouds,23.0,10.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Osaka,asia,Partly cloudy. Cool,55.0,16.0,1:13 am,2026-12-03 11:13:00,1,night
+Patna,asia,Fog. Mild,63.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Perm,asia,Light snow. Passing clouds,1.0,1.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Petropavlovsk-Kamchatsky,asia,Clear. Cold,18.0,10.0,4:13 am,2026-12-03 11:13:00,4,night
+Pevek,asia,Overcast. Frigid,-1.0,11.0,4:13 am,2026-12-03 11:13:00,4,night
+Phnom Penh,asia,Clear. Warm,77.0,8.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Pontianak,asia,Overcast. Warm,80.0,2.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Port-aux-Francais,asia,Quite cool,40.0,34.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Pune,asia,Passing clouds. Mild,71.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Pyongyang,asia,Clear. Chilly,33.0,2.0,1:13 am,2026-12-03 11:13:00,1,night
+Riyadh,asia,Clear. Mild,70.0,10.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Sapporo,asia,Light snow. Overcast,36.0,38.0,1:13 am,2026-12-03 11:13:00,1,night
+Seoul,asia,Passing clouds. Chilly,34.0,3.0,1:13 am,2026-12-03 11:13:00,1,night
+Shanghai,asia,Passing clouds. Cool,61.0,1.0,12:13 am,2026-12-03 11:13:00,0,night
+Shenzhen,asia,Clear. Mild,75.0,3.0,12:13 am,2026-12-03 11:13:00,0,night
+Singapore,asia,Passing clouds. Warm,84.0,5.0,12:13 am,2026-12-03 11:13:00,0,night
+Srednekolymsk,asia,Extremely cold,-14.0,7.0,3:13 am,2026-12-03 11:13:00,3,night
+Sri Jayawardenepura Kotte,asia,Sprinkles. Overcast,78.0,2.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Surabaya,asia,Passing clouds. Warm,85.0,7.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Surat,asia,Clear. Mild,75.0,3.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Suzhou,asia,Passing clouds. Cool,61.0,1.0,12:13 am,2026-12-03 11:13:00,0,night
+Taipei,asia,Passing clouds. Mild,75.0,17.0,12:13 am,2026-12-03 11:13:00,0,night
+Tashkent,asia,Light rain. Low clouds,36.0,2.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Tbilisi,asia,Overcast. Chilly,39.0,9.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Tel Aviv,asia,Passing clouds. Cool,59.0,9.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Thimphu,asia,Passing clouds. Mild,72.0,0.0,10:13 pm,2026-12-03 11:13:00,22,evening
+Thiruvananthapuram,asia,Drizzle. Fog,84.0,3.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Tiksi,asia,Light snow. Overcast,4.0,2.0,1:13 am,2026-12-03 11:13:00,1,night
+Tokyo,asia,Cool,60.0,16.0,1:13 am,2026-12-03 11:13:00,1,night
+Ufa,asia,Light snow. Ice fog,19.0,6.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Ulaanbaatar,asia,Passing clouds. Frigid,-8.0,1.0,12:13 am,2026-12-03 11:13:00,0,night
+Ürümqi,asia,Light snow. Passing clouds,27.0,6.0,12:13 am,2026-12-03 11:13:00,0,night
+Varanasi,asia,Fog. Mild,63.0,0.0,9:43 pm,2026-12-03 11:13:00,21,evening
+Verkhoyansk,asia,Passing clouds. Extremely cold,-44.0,0.0,2:13 am,2026-12-03 11:13:00,2,night
+Vientiane,asia,Fog. Warm,79.0,2.0,11:13 pm,2026-12-03 11:13:00,23,evening
+Vladivostok,asia,Clear. Cold,24.0,16.0,2:13 am,2026-12-03 11:13:00,2,night
+Yakutsk,asia,Clear. Extremely cold,-31.0,3.0,1:13 am,2026-12-03 11:13:00,1,night
+Yangon,asia,Passing clouds. Warm,79.0,3.0,10:43 pm,2026-12-03 11:13:00,22,evening
+Yekaterinburg,asia,Ice fog. Frigid,-9.0,1.0,9:13 pm,2026-12-03 11:13:00,21,evening
+Yerevan,asia,Chilly,30.0,0.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Yokohama,asia,Passing clouds. Refreshingly cool,61.0,17.0,1:13 am,2026-12-03 11:13:00,1,night
+Yuzhno-Sakhalinsk,asia,Clear. Cold,19.0,10.0,3:13 am,2026-12-03 11:13:00,3,night
+Adamstown,australasia,Passing clouds. Mild,69.0,9.0,8:13 am,2026-12-03 11:13:00,8,morning
+Adelaide,australasia,Cool,64.0,2.0,2:43 am,2026-12-03 11:13:00,2,night
+Alice Springs,australasia,Clear. Mild,70.0,0.0,1:43 am,2026-12-03 11:13:00,1,night
+Alofi,australasia,Clear. Mild,64.0,1.0,5:13 am,2026-12-03 11:13:00,5,night
+Apia,australasia,Passing clouds. Warm,79.0,7.0,5:13 am,2026-12-03 11:13:00,5,night
+Arawa,australasia,Passing clouds. Warm,81.0,0.0,3:13 am,2026-12-03 11:13:00,3,night
+Atafu,australasia,Passing clouds. Mild,75.0,9.0,5:13 am,2026-12-03 11:13:00,5,night
+Auckland,australasia,Passing clouds. Mild,63.0,15.0,5:13 am,2026-12-03 11:13:00,5,night
+Baker Island,australasia,Passing clouds. Warm,83.0,,4:13 am,2026-12-03 11:13:00,4,night
+Bantam,australasia,Passing clouds. Warm,81.0,14.0,10:43 pm,2026-12-03 11:13:00,22,evening
+Bowral,australasia,Pleasantly warm,85.0,38.0,3:13 am,2026-12-03 11:13:00,3,night
+Brisbane,australasia,Cool,69.0,0.0,2:13 am,2026-12-03 11:13:00,2,night
+Buka,australasia,Passing clouds. Warm,81.0,0.0,3:13 am,2026-12-03 11:13:00,3,night
+Cairns,australasia,Clear. Warm,79.0,8.0,2:13 am,2026-12-03 11:13:00,2,night
+Canberra,australasia,Clear. Mild,73.0,12.0,3:13 am,2026-12-03 11:13:00,3,night
+Chatham Islands,australasia,Mild,64.0,85.0,5:58 am,2026-12-03 11:13:00,5,night
+Christchurch,australasia,Clear. Cool,59.0,7.0,5:13 am,2026-12-03 11:13:00,5,night
+Colonia,australasia,Passing clouds. Warm,80.0,8.0,2:13 am,2026-12-03 11:13:00,2,night
+Darwin,australasia,Light rain. Passing clouds,79.0,7.0,1:43 am,2026-12-03 11:13:00,1,night
+Eucla,australasia,Cool,62.0,11.0,12:58 am,2026-12-03 11:13:00,0,night
+Fakaofo,australasia,Passing clouds. Warm,79.0,7.0,5:13 am,2026-12-03 11:13:00,5,night
+Funafuti,australasia,Passing clouds. Warm,81.0,5.0,4:13 am,2026-12-03 11:13:00,4,night
+Gambier Islands,australasia,Passing clouds. Mild,69.0,9.0,7:13 am,2026-12-03 11:13:00,7,morning
+Gizo,australasia,Haze. Warm,84.0,7.0,3:13 am,2026-12-03 11:13:00,3,night
+Hobart,australasia,Passing clouds. Refreshingly cool,59.0,15.0,3:13 am,2026-12-03 11:13:00,3,night
+Honiara,australasia,Haze. Warm,79.0,7.0,3:13 am,2026-12-03 11:13:00,3,night
+Howland Island,australasia,Passing clouds. Warm,81.0,5.0,4:13 am,2026-12-03 11:13:00,4,night
+Johnston Atoll,australasia,Overcast. Mild,68.0,5.0,6:13 am,2026-12-03 11:13:00,6,morning
+Kanton Island,australasia,Passing clouds. Warm,81.0,5.0,5:13 am,2026-12-03 11:13:00,5,night
+Kiama,australasia,Pleasantly warm,85.0,38.0,3:13 am,2026-12-03 11:13:00,3,night
+Kingston,australasia,Overcast. Mild,66.0,8.0,4:13 am,2026-12-03 11:13:00,4,night
+Kiritimati,australasia,Broken clouds. Warm,79.0,6.0,6:13 am,2026-12-03 11:13:00,6,morning
+Kolonia,australasia,Sprinkles. Mostly cloudy,79.0,0.0,3:13 am,2026-12-03 11:13:00,3,night
+Koror,australasia,Partly cloudy. Warm,82.0,5.0,1:13 am,2026-12-03 11:13:00,1,night
+Kwajalein,australasia,Passing clouds. Warm,80.0,10.0,4:13 am,2026-12-03 11:13:00,4,night
+Labasa,australasia,Passing clouds. Mild,70.0,0.0,4:13 am,2026-12-03 11:13:00,4,night
+Lae,australasia,Warm,82.0,,2:13 am,2026-12-03 11:13:00,2,night
+Lautoka,australasia,Passing clouds. Mild,72.0,3.0,4:13 am,2026-12-03 11:13:00,4,night
+Levuka,australasia,Passing clouds. Mild,70.0,0.0,4:13 am,2026-12-03 11:13:00,4,night
+Lord Howe Island,australasia,Mild,70.0,13.0,3:13 am,2026-12-03 11:13:00,3,night
+Luganville,australasia,Mild,75.0,0.0,3:13 am,2026-12-03 11:13:00,3,night
+Majuro,australasia,Passing clouds. Warm,81.0,8.0,4:13 am,2026-12-03 11:13:00,4,night
+Mata-Utu,australasia,Partly cloudy. Warm,79.0,6.0,4:13 am,2026-12-03 11:13:00,4,night
+Melbourne,australasia,Clear. Cool,59.0,6.0,3:13 am,2026-12-03 11:13:00,3,night
+Melekeok,australasia,Passing clouds. Warm,82.0,9.0,1:13 am,2026-12-03 11:13:00,1,night
+Midway Atoll,australasia,Clear. Mild,66.0,0.0,5:13 am,2026-12-03 11:13:00,5,night
+Mount Hagen,australasia,Thunderstorms. Low clouds,80.0,11.0,2:13 am,2026-12-03 11:13:00,2,night
+Nadi,australasia,Passing clouds. Mild,72.0,3.0,4:13 am,2026-12-03 11:13:00,4,night
+Neiafu,australasia,Overcast. Mild,73.0,7.0,5:13 am,2026-12-03 11:13:00,5,night
+Ngerulmud,australasia,Passing clouds. Warm,82.0,9.0,1:13 am,2026-12-03 11:13:00,1,night
+Noumea,australasia,Mostly cloudy. Mild,73.0,12.0,3:13 am,2026-12-03 11:13:00,3,night
+Nuku'alofa,australasia,Passing clouds. Mild,73.0,7.0,5:13 am,2026-12-03 11:13:00,5,night
+Pago Pago,australasia,Overcast. Warm,77.0,8.0,5:13 am,2026-12-03 11:13:00,5,night
+Palikir,australasia,Sprinkles. Mostly cloudy,79.0,0.0,3:13 am,2026-12-03 11:13:00,3,night
+Palmerston North,australasia,Rain showers. Overcast,61.0,25.0,5:13 am,2026-12-03 11:13:00,5,night
+Pangai,australasia,Passing clouds. Mild,76.0,13.0,5:13 am,2026-12-03 11:13:00,5,night
+Papeete,australasia,Partly sunny. Mild,72.0,3.0,6:13 am,2026-12-03 11:13:00,6,morning
+Perth,australasia,Clear. Mild,66.0,7.0,12:13 am,2026-12-03 11:13:00,0,night
+Port Moresby,australasia,Warm,82.0,,2:13 am,2026-12-03 11:13:00,2,night
+Port Vila,australasia,Drizzle. Mostly cloudy,77.0,10.0,3:13 am,2026-12-03 11:13:00,3,night
+Rabaul,australasia,Passing clouds. Warm,81.0,0.0,2:13 am,2026-12-03 11:13:00,2,night
+Rarotonga,australasia,Overcast. Mild,70.0,2.0,6:13 am,2026-12-03 11:13:00,6,morning
+Rawaki,australasia,Passing clouds. Warm,79.0,7.0,5:13 am,2026-12-03 11:13:00,5,night
+Salelologa (Savai'i),australasia,Passing clouds. Mild,75.0,9.0,5:13 am,2026-12-03 11:13:00,5,night
+Suva,australasia,Passing clouds. Mild,69.0,,4:13 am,2026-12-03 11:13:00,4,night
+Sydney,australasia,Clear. Warm,81.0,12.0,3:13 am,2026-12-03 11:13:00,3,night
+Tabiteuea,australasia,Passing clouds. Warm,80.0,,4:13 am,2026-12-03 11:13:00,4,night
+Taiohae,australasia,Clear. Cold,11.0,49.0,6:43 am,2026-12-03 11:13:00,6,morning
+Tarawa,australasia,Passing clouds. Warm,80.0,,4:13 am,2026-12-03 11:13:00,4,night
+Tauranga,australasia,Cool,60.0,27.0,5:13 am,2026-12-03 11:13:00,5,night
+Tennant Creek,australasia,Pleasantly warm,83.0,0.0,1:43 am,2026-12-03 11:13:00,1,night
+Traralgon,australasia,Cool,55.0,13.0,3:13 am,2026-12-03 11:13:00,3,night
+Vaitape (Bora Bora),australasia,Partly sunny. Mild,72.0,3.0,6:13 am,2026-12-03 11:13:00,6,morning
+Wellington,australasia,Passing clouds. Mild,63.0,23.0,5:13 am,2026-12-03 11:13:00,5,night
+Weno,australasia,Mostly cloudy. Warm,81.0,7.0,2:13 am,2026-12-03 11:13:00,2,night
+Wollongong,australasia,Pleasantly warm,85.0,38.0,3:13 am,2026-12-03 11:13:00,3,night
+Yaren,australasia,Passing clouds. Warm,80.0,,4:13 am,2026-12-03 11:13:00,4,night
+Amsterdam,europe,Fog. Cool,46.0,7.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Andorra La Vella,europe,Sunny. Cool,54.0,8.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Athens,europe,Cool,49.0,20.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Barcelona,europe,Scattered clouds. Cool,61.0,5.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Belfast,europe,Passing clouds. Cool,46.0,3.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Belgrade,europe,Overcast. Cold,25.0,3.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Belushya Guba,europe,Overcast. Chilly,27.0,27.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Berlin,europe,Overcast. Quite cool,41.0,6.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Bern,europe,Clear. Chilly,36.0,5.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Bratislava,europe,Passing clouds. Cold,25.0,7.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Brussels,europe,Passing clouds. Cool,48.0,3.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Bucharest,europe,Clear. Chilly,32.0,6.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Budapest,europe,Ice fog. Cold,25.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Cardiff,europe,Mostly cloudy. Cool,46.0,9.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Chișinău,europe,Clear. Chilly,30.0,9.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Copenhagen,europe,Clear. Quite cool,41.0,8.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Dnipro,europe,Overcast. Chilly,27.0,0.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Douglas,europe,Scattered clouds. Cool,46.0,15.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Dublin,europe,Passing clouds. Cool,46.0,6.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Edinburgh,europe,Fog. Chilly,37.0,2.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Frankfurt,europe,Mostly cloudy. Quite cool,41.0,5.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Geneva,europe,Passing clouds. Quite cool,43.0,1.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Gibraltar,europe,Passing clouds. Mild,64.0,17.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Glasgow,europe,Fog. Quite cool,41.0,3.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Helsinki,europe,Passing clouds. Chilly,36.0,12.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Izhevsk,europe,Light snow. Overcast,16.0,2.0,8:13 pm,2026-12-03 11:13:00,20,evening
+Kaliningrad,europe,Passing clouds. Chilly,39.0,10.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Kazan,europe,Clear. Cold,12.0,8.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Kemi,europe,Clear. Cold,21.0,1.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Kyiv,europe,Overcast. Chilly,29.0,2.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Lisbon,europe,Passing clouds. Cool,57.0,6.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Ljubljana,europe,Ice fog. Cold,23.0,1.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+London,europe,More clouds than sun. Cool,52.0,8.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Longyearbyen,europe,Light snow. Broken clouds,32.0,9.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Luxembourg,europe,Drizzle. Fog,43.0,6.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Madrid,europe,Overcast. Cool,48.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Milan,europe,Light fog. Chilly,37.0,3.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Minsk,europe,Ice fog. Chilly,32.0,13.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Monaco,europe,Passing clouds. Cool,55.0,3.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Moscow,europe,Low clouds. Cold,21.0,4.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Murmansk,europe,Chilly,27.0,1.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Novgorod,europe,Light rain. Low clouds,33.0,4.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Oslo,europe,Clear. Quite cool,41.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Palma,europe,Passing clouds. Cool,59.0,1.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Paris,europe,Sunny. Cool,48.0,1.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Podgorica,europe,Clear. Cool,46.0,1.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Ponta Delgada,europe,Scattered clouds. Mild,66.0,8.0,3:13 pm,2026-12-03 11:13:00,15,afternoon
+Prague,europe,Ice fog. Chilly,30.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Pristina,europe,Sunny. Chilly,39.0,11.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Reykjavik,europe,Broken clouds. Cool,46.0,14.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Riga,europe,Passing clouds. Chilly,39.0,5.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Rome,europe,Sunny. Refreshingly cool,55.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Rovaniemi,europe,Ice fog. Cold,19.0,3.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Saint Petersburg,europe,Mostly cloudy. Chilly,39.0,15.0,7:13 pm,2026-12-03 11:13:00,19,evening
+Samara,europe,Light snow. Passing clouds,23.0,8.0,8:13 pm,2026-12-03 11:13:00,20,evening
+San Marino,europe,Sunny. Quite cool,45.0,7.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Sarajevo,europe,Clear. Chilly,27.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Skopje,europe,Clear. Chilly,39.0,9.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Sofia,europe,Clear. Cold,24.0,2.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Stockholm,europe,Clear. Chilly,36.0,6.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Tallinn,europe,Passing clouds. Quite cool,41.0,17.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Tirana,europe,Clear. Cool,54.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Tórshavn,europe,Passing clouds. Cool,46.0,17.0,4:13 pm,2026-12-03 11:13:00,16,afternoon
+Tromsø,europe,Scattered showers. Broken clouds,36.0,16.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Vaduz,europe,Low clouds. Chilly,37.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Valletta,europe,Passing clouds. Refreshingly cool,59.0,8.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Vatican City,europe,Sunny. Refreshingly cool,55.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Vienna,europe,Passing clouds. Cold,21.0,8.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Vilnius,europe,Fog. Chilly,37.0,8.0,6:13 pm,2026-12-03 11:13:00,18,evening
+Warsaw,europe,Fog. Chilly,34.0,8.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Zagreb,europe,Clear. Cold,25.0,6.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Zürich,europe,Fog. Chilly,34.0,2.0,5:13 pm,2026-12-03 11:13:00,17,afternoon
+Acapulco,namerica,Partly sunny. Warm,82.0,7.0,10:13 am,2026-12-03 11:13:00,10,morning
+Adak,namerica,Passing clouds. Chilly,34.0,9.0,6:13 am,2026-12-03 11:13:00,6,morning
+Aguascalientes,namerica,Sunny. Cool,61.0,9.0,10:13 am,2026-12-03 11:13:00,10,morning
+Albuquerque,namerica,Passing clouds. Cool,45.0,0.0,9:13 am,2026-12-03 11:13:00,9,morning
+Alert,namerica,Light snow. Partly sunny,-15.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Anchorage,namerica,Overcast. Chilly,26.0,5.0,7:13 am,2026-12-03 11:13:00,7,morning
+Atlanta,namerica,Overcast. Cool,50.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Augusta,namerica,Sunny. Chilly,36.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Austin,namerica,Scattered clouds. Mild,72.0,3.0,10:13 am,2026-12-03 11:13:00,10,morning
+Baker Lake,namerica,Overcast. Cold,12.0,22.0,10:13 am,2026-12-03 11:13:00,10,morning
+Baltimore,namerica,Partly sunny. Cool,47.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Basse-Terre (Guadeloupe),namerica,Broken clouds. Warm,86.0,15.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Basseterre (St. Kitts),namerica,Passing clouds. Hot,90.0,17.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Belmopan,namerica,Scattered clouds. Warm,85.0,13.0,10:13 am,2026-12-03 11:13:00,10,morning
+Billings,namerica,Scattered clouds. Chilly,27.0,12.0,9:13 am,2026-12-03 11:13:00,9,morning
+Bismarck,namerica,Light snow. Ice fog,25.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Blanc-Sablon,namerica,Overcast. Cold,19.0,16.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Boise,namerica,Overcast. Quite cool,43.0,14.0,9:13 am,2026-12-03 11:13:00,9,morning
+Boston,namerica,Scattered clouds. Cool,51.0,13.0,11:13 am,2026-12-03 11:13:00,11,morning
+Bridgetown,namerica,Sprinkles. Broken clouds,81.0,17.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Calgary,namerica,Passing clouds. Chilly,34.0,3.0,10:13 am,2026-12-03 11:13:00,10,morning
+Cancún,namerica,Scattered clouds. Warm,84.0,15.0,11:13 am,2026-12-03 11:13:00,11,morning
+Castries,namerica,Passing clouds. Warm,86.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Charleston,namerica,Partly sunny. Quite cool,42.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Cheyenne,namerica,Light snow. Fog,33.0,12.0,9:13 am,2026-12-03 11:13:00,9,morning
+Chibougamau,namerica,Light rain. Fog,36.0,9.0,11:13 am,2026-12-03 11:13:00,11,morning
+Chicago,namerica,Fog. Cool,52.0,10.0,10:13 am,2026-12-03 11:13:00,10,morning
+Columbia,namerica,Sunny. Cool,51.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Columbus,namerica,Partly sunny. Cool,50.0,10.0,11:13 am,2026-12-03 11:13:00,11,morning
+Concord,namerica,Sunny. Chilly,33.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Coral Harbour,namerica,Passing clouds. Frigid,-9.0,2.0,11:13 am,2026-12-03 11:13:00,11,morning
+Dallas,namerica,Overcast. Cool,62.0,3.0,10:13 am,2026-12-03 11:13:00,10,morning
+Denver,namerica,Light snow. Fog,33.0,16.0,9:13 am,2026-12-03 11:13:00,9,morning
+Des Moines,namerica,Overcast. Cool,50.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Detroit,namerica,Sunny. Cool,51.0,9.0,11:13 am,2026-12-03 11:13:00,11,morning
+Dover,namerica,Sunny. Cool,51.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Edmonton,namerica,Passing clouds. Cold,21.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Eureka,namerica,Snow flurries. Passing clouds,-9.0,14.0,11:13 am,2026-12-03 11:13:00,11,morning
+Fairbanks,namerica,Clear. Frigid,-8.0,3.0,7:13 am,2026-12-03 11:13:00,7,morning
+Fort-de-France,namerica,Scattered clouds. Warm,88.0,17.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+George Town,namerica,Scattered clouds. Warm,88.0,14.0,11:13 am,2026-12-03 11:13:00,11,morning
+Grise Fiord,namerica,Passing clouds. Frigid,-2.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Guadalajara,namerica,Sunny. Cool,61.0,0.0,10:13 am,2026-12-03 11:13:00,10,morning
+Guatemala City,namerica,Passing clouds. Mild,72.0,12.0,10:13 am,2026-12-03 11:13:00,10,morning
+Hagåtña,namerica,Passing clouds. Warm,82.0,31.0,2:13 am,2026-12-03 11:13:00,2,night
+Halifax,namerica,Broken clouds. Chilly,39.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Hamilton,namerica,Scattered clouds. Mild,73.0,7.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Happy Valley-Goose Bay,namerica,Broken clouds. Cold,18.0,8.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Hartford,namerica,Sunny. Cool,51.0,6.0,11:13 am,2026-12-03 11:13:00,11,morning
+Havana,namerica,Passing clouds. Warm,82.0,9.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Hermosillo,namerica,Sunny. Mild,66.0,6.0,9:13 am,2026-12-03 11:13:00,9,morning
+Honolulu,namerica,Light rain. Mostly cloudy,71.0,8.0,6:13 am,2026-12-03 11:13:00,6,morning
+Houston,namerica,Mostly cloudy. Warm,77.0,21.0,10:13 am,2026-12-03 11:13:00,10,morning
+Indianapolis,namerica,Partly sunny. Cool,52.0,25.0,11:13 am,2026-12-03 11:13:00,11,morning
+Inuvik,namerica,Snow flurries. Passing clouds,-17.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Jackson,namerica,Fog. Cool,56.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Juneau,namerica,Light rain. Mostly cloudy,38.0,18.0,7:13 am,2026-12-03 11:13:00,7,morning
+Kansas City,namerica,Mostly cloudy. Cool,59.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Kingstown,namerica,Passing clouds. Warm,88.0,18.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Knoxville,namerica,Fog. Cool,52.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Kuujjuaq,namerica,Mostly cloudy. Cold,14.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Las Vegas,namerica,Partly sunny. Cool,49.0,11.0,8:13 am,2026-12-03 11:13:00,8,morning
+Lincoln,namerica,Light rain. Fog,51.0,9.0,10:13 am,2026-12-03 11:13:00,10,morning
+Little Rock,namerica,Overcast. Cool,52.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Los Angeles,namerica,Overcast. Cool,60.0,3.0,8:13 am,2026-12-03 11:13:00,8,morning
+Louisville,namerica,Partly sunny. Cool,56.0,7.0,11:13 am,2026-12-03 11:13:00,11,morning
+Madison,namerica,Fog. Cool,45.0,0.0,10:13 am,2026-12-03 11:13:00,10,morning
+Managua,namerica,Scattered clouds. Warm,86.0,14.0,10:13 am,2026-12-03 11:13:00,10,morning
+Mary's Harbour,namerica,Sunny. Cold,18.0,7.0,12:43 pm,2026-12-03 11:13:00,12,afternoon
+Mazatlan,namerica,Passing clouds. Warm,77.0,0.0,9:13 am,2026-12-03 11:13:00,9,morning
+Mexicali,namerica,Sunny. Cool,52.0,0.0,8:13 am,2026-12-03 11:13:00,8,morning
+Mexico City,namerica,Sunny. Refreshingly cool,61.0,0.0,10:13 am,2026-12-03 11:13:00,10,morning
+Miami,namerica,Partly sunny. Warm,83.0,17.0,11:13 am,2026-12-03 11:13:00,11,morning
+Midland,namerica,Sunny. Cool,57.0,17.0,10:13 am,2026-12-03 11:13:00,10,morning
+Milwaukee,namerica,Sunny. Cool,46.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Minneapolis,namerica,Partly sunny. Chilly,40.0,20.0,10:13 am,2026-12-03 11:13:00,10,morning
+Montgomery,namerica,Overcast. Cool,61.0,8.0,10:13 am,2026-12-03 11:13:00,10,morning
+Montpelier,namerica,Sunny. Chilly,31.0,0.0,11:13 am,2026-12-03 11:13:00,11,morning
+Montréal,namerica,Scattered clouds. Quite cool,41.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Nashville,namerica,Passing clouds. Cool,55.0,8.0,10:13 am,2026-12-03 11:13:00,10,morning
+Nassau,namerica,Passing clouds. Warm,84.0,13.0,11:13 am,2026-12-03 11:13:00,11,morning
+New Orleans,namerica,Sunny. Mild,68.0,10.0,10:13 am,2026-12-03 11:13:00,10,morning
+New York,namerica,Sunny. Cool,49.0,,11:13 am,2026-12-03 11:13:00,11,morning
+Newark,namerica,Partly sunny. Cool,46.0,6.0,11:13 am,2026-12-03 11:13:00,11,morning
+Oklahoma City,namerica,More clouds than sun. Cool,58.0,16.0,10:13 am,2026-12-03 11:13:00,10,morning
+Orlando,namerica,Passing clouds. Mild,75.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Ottawa,namerica,Passing clouds. Quite cool,43.0,10.0,11:13 am,2026-12-03 11:13:00,11,morning
+Panama,namerica,Scattered clouds. Warm,84.0,9.0,11:13 am,2026-12-03 11:13:00,11,morning
+Pensacola,namerica,Fog. Mild,63.0,12.0,10:13 am,2026-12-03 11:13:00,10,morning
+Philadelphia,namerica,Partly sunny. Cool,49.0,6.0,11:13 am,2026-12-03 11:13:00,11,morning
+Phoenix,namerica,Scattered clouds. Cool,53.0,0.0,9:13 am,2026-12-03 11:13:00,9,morning
+Pond Inlet,namerica,Overcast. Frigid,-4.0,7.0,11:13 am,2026-12-03 11:13:00,11,morning
+Port-au-Prince,namerica,Passing clouds. Hot,91.0,18.0,11:13 am,2026-12-03 11:13:00,11,morning
+Portland,namerica,Light rain. Overcast,44.0,10.0,8:13 am,2026-12-03 11:13:00,8,morning
+Providence,namerica,Partly sunny. Cool,50.0,14.0,11:13 am,2026-12-03 11:13:00,11,morning
+Québec,namerica,Broken clouds. Chilly,37.0,7.0,11:13 am,2026-12-03 11:13:00,11,morning
+Raleigh,namerica,Partly sunny. Cool,54.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Rapid City,namerica,Sunny. Chilly,32.0,5.0,9:13 am,2026-12-03 11:13:00,9,morning
+Regina,namerica,Ice fog. Cold,23.0,14.0,10:13 am,2026-12-03 11:13:00,10,morning
+Resolute Bay,namerica,Snow flurries. Passing clouds,-2.0,15.0,10:13 am,2026-12-03 11:13:00,10,morning
+Richmond,namerica,Partly sunny. Cool,51.0,7.0,11:13 am,2026-12-03 11:13:00,11,morning
+Roseau,namerica,Sprinkles. Partly sunny,81.0,3.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Sacramento,namerica,Light rain. Overcast,50.0,7.0,8:13 am,2026-12-03 11:13:00,8,morning
+Saint George's,namerica,Passing clouds. Warm,88.0,16.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Saint John (New Brunswick),namerica,Partly sunny. Quite cool,45.0,15.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Saint John's (Antigua),namerica,Scattered showers. Passing clouds,84.0,16.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Saint Paul,namerica,Sunny. Chilly,40.0,7.0,10:13 am,2026-12-03 11:13:00,10,morning
+Salem,namerica,Mostly cloudy. Quite cool,44.0,12.0,8:13 am,2026-12-03 11:13:00,8,morning
+Salt Lake City,namerica,Overcast. Quite cool,44.0,3.0,9:13 am,2026-12-03 11:13:00,9,morning
+San Diego,namerica,Broken clouds. Cool,60.0,7.0,8:13 am,2026-12-03 11:13:00,8,morning
+San Francisco,namerica,Light rain. Fog,55.0,7.0,8:13 am,2026-12-03 11:13:00,8,morning
+San Jose (Costa Rica),namerica,Scattered clouds. Warm,81.0,16.0,10:13 am,2026-12-03 11:13:00,10,morning
+San Jose (US-CA),namerica,Light rain. Mostly cloudy,53.0,3.0,8:13 am,2026-12-03 11:13:00,8,morning
+San Juan,namerica,Scattered clouds. Warm,84.0,15.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+San Salvador,namerica,Passing clouds. Warm,81.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Santo Domingo,namerica,Scattered clouds. Warm,86.0,9.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Seattle,namerica,Light rain. Overcast,45.0,0.0,8:13 am,2026-12-03 11:13:00,8,morning
+Sioux Falls,namerica,Overcast. Quite cool,42.0,10.0,10:13 am,2026-12-03 11:13:00,10,morning
+St. John's (Newfoundland),namerica,Scattered clouds. Chilly,34.0,24.0,12:43 pm,2026-12-03 11:13:00,12,afternoon
+St. Louis,namerica,Partly sunny. Cool,56.0,9.0,10:13 am,2026-12-03 11:13:00,10,morning
+Tegucigalpa,namerica,Partly sunny. Mild,73.0,10.0,10:13 am,2026-12-03 11:13:00,10,morning
+Tijuana,namerica,Partly sunny. Cool,59.0,5.0,8:13 am,2026-12-03 11:13:00,8,morning
+Topeka,namerica,Partly sunny. Cool,58.0,15.0,10:13 am,2026-12-03 11:13:00,10,morning
+Toronto,namerica,Partly sunny. Cool,50.0,9.0,11:13 am,2026-12-03 11:13:00,11,morning
+Unalaska,namerica,Light rain. Partly cloudy,37.0,8.0,7:13 am,2026-12-03 11:13:00,7,morning
+Vancouver,namerica,Light rain. Overcast,43.0,6.0,9:13 am,2026-12-03 11:13:00,9,morning
+Veracruz,namerica,Sunny. Warm,79.0,3.0,10:13 am,2026-12-03 11:13:00,10,morning
+Wake Island,namerica,Mostly cloudy. Warm,80.0,21.0,4:13 am,2026-12-03 11:13:00,4,night
+Washington DC,namerica,Partly sunny. Cool,47.0,8.0,11:13 am,2026-12-03 11:13:00,11,morning
+Whitehorse,namerica,Passing clouds. Cold,18.0,3.0,9:13 am,2026-12-03 11:13:00,9,morning
+Winnipeg,namerica,Cold,24.0,6.0,11:13 am,2026-12-03 11:13:00,11,morning
+Yellowknife,namerica,Light snow. Overcast,10.0,6.0,10:13 am,2026-12-03 11:13:00,10,morning
+Ambato,samerica,Scattered clouds. Mild,66.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Antofagasta,samerica,Broken clouds. Warm,77.0,8.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Arauca,samerica,Sunny. Hot,90.0,6.0,11:13 am,2026-12-03 11:13:00,11,morning
+Arequipa,samerica,Passing clouds. Mild,68.0,10.0,11:13 am,2026-12-03 11:13:00,11,morning
+Artigas,samerica,Sunny. Mild,68.0,15.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Asuncion,samerica,Passing clouds. Warm,81.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Balsas,samerica,Partly sunny. Hot,90.0,12.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Barquisimeto,samerica,Passing clouds. Warm,82.0,114.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Barra do Garças,samerica,Passing clouds. Warm,88.0,3.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Barranquilla,samerica,Passing clouds. Warm,88.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Belém,samerica,Scattered clouds. Warm,86.0,15.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Belo Horizonte,samerica,Scattered showers. Broken clouds,84.0,6.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Boa Vista,samerica,Partly sunny. Extremely hot,93.0,21.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Bogota,samerica,Partly sunny. Mild,66.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Brasilia,samerica,Partly sunny. Warm,77.0,21.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Bucaramanga,samerica,Warm,77.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Buenos Aires,samerica,Passing clouds. Mild,66.0,8.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Cali,samerica,Scattered clouds. Warm,79.0,2.0,11:13 am,2026-12-03 11:13:00,11,morning
+Callao,samerica,Overcast. Warm,84.0,,11:13 am,2026-12-03 11:13:00,11,morning
+Campinas,samerica,Mostly cloudy. Mild,75.0,21.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Canelones,samerica,Passing clouds. Mild,66.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Caracas,samerica,Passing clouds. Warm,84.0,3.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Carlini Base,samerica,Overcast. Chilly,33.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Cartagena,samerica,Passing clouds. Hot,90.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Cayenne,samerica,Mostly cloudy. Warm,86.0,16.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Chaguanas,samerica,Passing clouds. Warm,88.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Chankillo,samerica,Scattered clouds. Warm,82.0,16.0,11:13 am,2026-12-03 11:13:00,11,morning
+Ciudad Bolívar,samerica,Passing clouds. Hot,90.0,12.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Ciudad del Este,samerica,Scattered clouds. Warm,79.0,6.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Ciudad Guayana,samerica,Scattered clouds. Warm,88.0,27.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Cobija,samerica,Partly sunny. Warm,82.0,3.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Cochabamba,samerica,Light rain. More clouds than sun,59.0,3.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Colonia del Sacramento,samerica,Passing clouds. Mild,64.0,10.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Córdoba,samerica,Overcast. Mild,67.0,16.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Criciúma,samerica,Partly sunny. Mild,71.0,34.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Cúcuta,samerica,Broken clouds. Warm,86.0,6.0,11:13 am,2026-12-03 11:13:00,11,morning
+Cuenca,samerica,Scattered clouds. Mild,64.0,2.0,11:13 am,2026-12-03 11:13:00,11,morning
+Curitiba,samerica,Drizzle. Mostly cloudy,61.0,8.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Durazno,samerica,Passing clouds. Mild,68.0,8.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Easter Island,samerica,Broken clouds. Mild,75.0,17.0,11:13 am,2026-12-03 11:13:00,11,morning
+Encarnación,samerica,Partly sunny. Warm,77.0,16.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Esmeraldas,samerica,Passing clouds. Warm,86.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Esperanza Base,samerica,Passing clouds. Chilly,37.0,13.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Fernando de Noronha,samerica,Scattered clouds. Warm,88.0,15.0,2:13 pm,2026-12-03 11:13:00,14,afternoon
+Florencia,samerica,Scattered clouds. Warm,84.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Florida,samerica,Passing clouds. Mild,66.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Fortaleza,samerica,Passing clouds. Hot,90.0,17.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Foz do Iguaçu,samerica,Scattered clouds. Warm,79.0,6.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Fray Bentos,samerica,Sunny. Mild,67.0,11.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Fuerte Olimpo,samerica,Low clouds. Mild,73.0,7.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Galapagos Islands,samerica,Passing clouds. Warm,86.0,5.0,10:13 am,2026-12-03 11:13:00,10,morning
+Georgetown,samerica,Partly sunny. Warm,87.0,9.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Goiânia,samerica,Overcast. Warm,81.0,4.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Gualeguaychú,samerica,Sunny. Mild,67.0,11.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Guarulhos,samerica,Mostly cloudy. Mild,68.0,7.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Guayaquil,samerica,Scattered clouds. Warm,88.0,7.0,11:13 am,2026-12-03 11:13:00,11,morning
+Gustavia,samerica,Scattered showers. Scattered clouds,86.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Ibarra,samerica,Partly sunny. Mild,64.0,,11:13 am,2026-12-03 11:13:00,11,morning
+Imperatriz,samerica,Partly sunny. Hot,90.0,12.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Inírida,samerica,Clear. Hot,90.0,12.0,11:13 am,2026-12-03 11:13:00,11,morning
+Iquitos,samerica,Scattered clouds. Warm,86.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+La Paz,samerica,Light rain. Low clouds,45.0,,12:13 pm,2026-12-03 11:13:00,12,afternoon
+La Plata,samerica,Sunny. Mild,69.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Lima,samerica,Overcast. Warm,84.0,,11:13 am,2026-12-03 11:13:00,11,morning
+Linden,samerica,Partly sunny. Hot,91.0,12.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Loja,samerica,Scattered clouds. Mild,64.0,2.0,11:13 am,2026-12-03 11:13:00,11,morning
+Maceió,samerica,Scattered clouds. Warm,88.0,16.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Machu Picchu Pueblo,samerica,Broken clouds. Mild,64.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Maldonado,samerica,Partly sunny. Mild,66.0,15.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Manaus,samerica,Scattered showers. Partly sunny,79.0,2.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Manizales,samerica,Scattered clouds. Warm,77.0,5.0,11:13 am,2026-12-03 11:13:00,11,morning
+Mar del Plata,samerica,Scattered clouds. Mild,65.0,20.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Maracaibo,samerica,Partly sunny. Warm,84.0,2.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Maracay,samerica,Scattered clouds. Hot,90.0,,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Marambio Base,samerica,Low clouds. Chilly,30.0,27.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Marigot,samerica,Scattered showers. Scattered clouds,86.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Medellin,samerica,Partly sunny. Mild,63.0,1.0,11:13 am,2026-12-03 11:13:00,11,morning
+Melo,samerica,Sunny. Mild,63.0,5.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Mendoza,samerica,Scattered clouds. Mild,66.0,7.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Mercedes,samerica,Sunny. Mild,67.0,11.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Minas,samerica,Partly sunny. Mild,66.0,15.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Mitú,samerica,Low clouds. Warm,83.0,11.0,11:13 am,2026-12-03 11:13:00,11,morning
+Montería,samerica,Scattered clouds. Hot,89.0,4.0,11:13 am,2026-12-03 11:13:00,11,morning
+Montevideo,samerica,Passing clouds. Mild,66.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Natal,samerica,Partly sunny. Hot,88.0,27.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Neuquén,samerica,Sunny. Pleasantly warm,77.0,18.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+New Amsterdam,samerica,Partly sunny. Hot,89.0,7.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Nieuw Nickerie,samerica,Scattered clouds. Warm,87.0,25.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Niterói,samerica,Light rain. Fog,73.0,7.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Paramaribo,samerica,Partly sunny. Hot,91.0,22.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Paysandú,samerica,Passing clouds. Mild,66.0,8.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Pedro Juan Caballero,samerica,Partly sunny. Mild,73.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Pereira,samerica,Scattered clouds. Mild,76.0,4.0,11:13 am,2026-12-03 11:13:00,11,morning
+Petrópolis,samerica,Light rain. Fog,75.0,8.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Philipsburg,samerica,Scattered showers. Scattered clouds,86.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Pirassununga,samerica,Broken clouds. Warm,82.0,6.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Popayán,samerica,Scattered clouds. Warm,79.0,2.0,11:13 am,2026-12-03 11:13:00,11,morning
+Port of Spain,samerica,Passing clouds. Warm,88.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Porto Alegre,samerica,Partly sunny. Mild,73.0,10.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Porto Velho,samerica,Light rain. Partly sunny,81.0,5.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Portoviejo,samerica,Scattered clouds. Warm,88.0,7.0,11:13 am,2026-12-03 11:13:00,11,morning
+Punta Arenas,samerica,Sunny. Cool,55.0,28.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Puyo,samerica,Scattered clouds. Mild,66.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Quito,samerica,Scattered clouds. Cool,61.0,6.0,11:13 am,2026-12-03 11:13:00,11,morning
+Rawson,samerica,Passing clouds. Pleasantly warm,78.0,22.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Recife,samerica,Scattered clouds. Warm,88.0,12.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Riberalta,samerica,Rain showers. Broken clouds,84.0,6.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Rio Branco,samerica,Broken clouds. Warm,84.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Rio de Janeiro,samerica,Light rain. Fog,73.0,7.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Rivera,samerica,Sunny. Mild,63.0,5.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Rocha,samerica,Partly sunny. Mild,66.0,15.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Rosario,samerica,Scattered clouds. Mild,66.0,7.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Saint-Laurent-du-Maroni,samerica,Scattered clouds. Hot,90.0,17.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Salta,samerica,Scattered showers. Overcast,63.0,12.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Salto,samerica,Overcast. Mild,67.0,13.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Salvador,samerica,Scattered clouds. Warm,88.0,21.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+San Fernando,samerica,Passing clouds. Warm,88.0,14.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+San Ignacio de Velasco,samerica,Mostly cloudy. Mild,70.0,9.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+San José de Mayo,samerica,Passing clouds. Mild,66.0,9.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Santa Cruz,samerica,Light rain. Mostly cloudy,70.0,15.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Santa Fe,samerica,Overcast. Mild,67.0,13.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Santarém,samerica,Scattered clouds. Extremely hot,93.0,22.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Santiago,samerica,Sunny. Warm,81.0,14.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Santos,samerica,Low clouds. Mild,64.0,14.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+São Félix do Xingu,samerica,Broken clouds. Warm,81.0,6.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+São Paulo,samerica,Low clouds. Mild,64.0,14.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Scarborough,samerica,Passing clouds. Warm,86.0,16.0,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Sincelejo,samerica,Scattered clouds. Warm,86.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Stanley,samerica,Partly sunny. Quite cool,43.0,21.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Tacuarembó,samerica,Sunny. Mild,63.0,5.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Tandil,samerica,Passing clouds. Mild,68.0,20.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Trinidad,samerica,Passing clouds. Mild,68.0,8.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Trujillo,samerica,Passing clouds. Warm,82.0,13.0,11:13 am,2026-12-03 11:13:00,11,morning
+Tucumán,samerica,Overcast. Cool,61.0,2.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Valencia,samerica,Scattered clouds. Hot,90.0,,12:13 pm,2026-12-03 11:13:00,12,afternoon
+Valparaíso,samerica,Sunny. Warm,81.0,14.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Villavicencio,samerica,Partly sunny. Mild,66.0,3.0,11:13 am,2026-12-03 11:13:00,11,morning
+Viña del Mar,samerica,Sunny. Warm,81.0,14.0,1:13 pm,2026-12-03 11:13:00,13,afternoon
+Vitória,samerica,Overcast. Mild,70.0,13.0,1:13 pm,2026-12-03 11:13:00,13,afternoon

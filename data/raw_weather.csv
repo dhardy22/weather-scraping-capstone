@@ -1,0 +1,635 @@
+city,continent,condition,temperature,wind,local_time,scraped_at
+Abidjan,africa,Scattered clouds. Warm,84 °F,8 mph,Thu 4:13 pm,2026-12-03 11:13
+Abuja,africa,,,,Thu 5:13 pm,2026-12-03 11:13
+Accra,africa,Sunny. Warm,88 °F,13 mph,Thu 4:13 pm,2026-12-03 11:13
+Addis Ababa,africa,Passing clouds. Mild,68 °F,9 mph,Thu 7:13 pm,2026-12-03 11:13
+Algiers,africa,Passing clouds. Mild,66 °F,16 mph,Thu 5:13 pm,2026-12-03 11:13
+Antananarivo,africa,Thundershowers. Partly cloudy,75 °F,12 mph,Thu 7:13 pm,2026-12-03 11:13
+Asmara,africa,Clear. Warm,86 °F,5 mph,Thu 7:13 pm,2026-12-03 11:13
+Bamako,africa,Passing clouds. Hot,91 °F,10 mph,Thu 4:13 pm,2026-12-03 11:13
+Bangui,africa,Passing clouds. Warm,86 °F,5 mph,Thu 5:13 pm,2026-12-03 11:13
+Banjul,africa,Sunny. Pleasantly warm,86 °F,14 mph,Thu 4:13 pm,2026-12-03 11:13
+Bissau,africa,Clear. Hot,90 °F,15 mph,Thu 4:13 pm,2026-12-03 11:13
+Brazzaville,africa,Scattered clouds. Hot,91 °F,6 mph,Thu 5:13 pm,2026-12-03 11:13
+Bujumbura,africa,Partly sunny. Mild,72 °F,0 mph,Thu 6:13 pm,2026-12-03 11:13
+Cairo,africa,Clear. Mild,64 °F,10 mph,Thu 6:13 pm,2026-12-03 11:13
+Cape Town,africa,Sunny. Mild,68 °F,22 mph,Thu 6:13 pm,2026-12-03 11:13
+Casablanca,africa,Sunny. Mild,68 °F,5 mph,Thu 4:13 pm,2026-12-03 11:13
+Ciudad de la Paz,africa,,,,Thu 5:13 pm,2026-12-03 11:13
+Conakry,africa,Scattered clouds. Hot,90 °F,9 mph,Thu 4:13 pm,2026-12-03 11:13
+Dakar,africa,Passing clouds. Warm,84 °F,14 mph,Thu 4:13 pm,2026-12-03 11:13
+Dar es Salaam,africa,Passing clouds. Warm,84 °F,13 mph,Thu 7:13 pm,2026-12-03 11:13
+Djibouti,africa,Passing clouds. Warm,84 °F,12 mph,Thu 7:13 pm,2026-12-03 11:13
+Dodoma,africa,Passing clouds. Extremely hot,93 °F,10 mph,Thu 7:13 pm,2026-12-03 11:13
+El Aaiún,africa,Clear. Pleasantly warm,81 °F,3 mph,Thu 4:13 pm,2026-12-03 11:13
+Freetown,africa,Scattered clouds. Hot,90 °F,9 mph,Thu 4:13 pm,2026-12-03 11:13
+Gaborone,africa,Warm,87 °F,0 mph,Thu 6:13 pm,2026-12-03 11:13
+Gitega,africa,Partly sunny. Mild,72 °F,0 mph,Thu 6:13 pm,2026-12-03 11:13
+Harare,africa,Scattered clouds. Hot,88 °F,7 mph,Thu 6:13 pm,2026-12-03 11:13
+Jamestown,africa,Warm,81 °F,0 mph,Thu 4:13 pm,2026-12-03 11:13
+Johannesburg,africa,Partly sunny. Mild,71 °F,18 mph,Thu 6:13 pm,2026-12-03 11:13
+Juba,africa,Partly sunny. Warm,77 °F,7 mph,Thu 6:13 pm,2026-12-03 11:13
+Kampala,africa,Partly sunny. Warm,84 °F,0 mph,Thu 7:13 pm,2026-12-03 11:13
+Khartoum,africa,Sunny. Mild,73 °F,7 mph,Thu 6:13 pm,2026-12-03 11:13
+Kigali,africa,Passing clouds. Mild,72 °F,3 mph,Thu 6:13 pm,2026-12-03 11:13
+Kinshasa,africa,Scattered clouds. Hot,91 °F,6 mph,Thu 5:13 pm,2026-12-03 11:13
+Lagos,africa,Partly sunny. Hot,89 °F,18 mph,Thu 5:13 pm,2026-12-03 11:13
+Libreville,africa,Passing clouds. Warm,88 °F,8 mph,Thu 5:13 pm,2026-12-03 11:13
+Lilongwe,africa,Thunderstorms. Partly sunny,84 °F,13 mph,Thu 6:13 pm,2026-12-03 11:13
+Lomé,africa,Passing clouds. Hot,90 °F,12 mph,Thu 4:13 pm,2026-12-03 11:13
+Luanda,africa,Passing clouds. Warm,84 °F,15 mph,Thu 5:13 pm,2026-12-03 11:13
+Lubumbashi,africa,Scattered clouds. Extremely hot,99 °F,10 mph,Thu 6:13 pm,2026-12-03 11:13
+Lusaka,africa,Scattered clouds. Extremely hot,99 °F,10 mph,Thu 6:13 pm,2026-12-03 11:13
+Malabo,africa,Scattered clouds. Warm,86 °F,5 mph,Thu 5:13 pm,2026-12-03 11:13
+Maputo,africa,Thunderstorms. Partly sunny,82 °F,15 mph,Thu 6:13 pm,2026-12-03 11:13
+Marion Island (Prince Edward Islands),africa,Scattered clouds. Cool,49 °F,25 mph,Thu 7:13 pm,2026-12-03 11:13
+Maseru,africa,Thunderstorms. Partly sunny,81 °F,18 mph,Thu 6:13 pm,2026-12-03 11:13
+Mbabane,africa,Partly sunny. Warm,84 °F,8 mph,Thu 6:13 pm,2026-12-03 11:13
+Mogadishu,africa,Scattered clouds. Hot,91 °F,7 mph,Thu 7:13 pm,2026-12-03 11:13
+Monrovia,africa,Partly sunny. Warm,88 °F,9 mph,Thu 4:13 pm,2026-12-03 11:13
+Moroni,africa,Passing clouds. Hot,90 °F,14 mph,Thu 7:13 pm,2026-12-03 11:13
+N'Djamena,africa,Clear. Extremely hot,93 °F,9 mph,Thu 5:13 pm,2026-12-03 11:13
+Nairobi,africa,Scattered clouds. Warm,79 °F,17 mph,Thu 7:13 pm,2026-12-03 11:13
+Niamey,africa,Passing clouds. Extremely hot,97 °F,7 mph,Thu 5:13 pm,2026-12-03 11:13
+Nouakchott,africa,Sunny. Pleasantly warm,86 °F,7 mph,Thu 4:13 pm,2026-12-03 11:13
+Ouagadougou,africa,Overcast. Hot,92 °F,22 mph,Thu 4:13 pm,2026-12-03 11:13
+Port Louis,africa,Passing clouds. Mild,72 °F,18 mph,Thu 8:13 pm,2026-12-03 11:13
+Porto Novo,africa,Passing clouds. Hot,90 °F,12 mph,Thu 5:13 pm,2026-12-03 11:13
+Praia,africa,Passing clouds. Warm,82 °F,16 mph,Thu 3:13 pm,2026-12-03 11:13
+Pretoria,africa,Warm,79 °F,2 mph,Thu 6:13 pm,2026-12-03 11:13
+Rabat,africa,Clear. Mild,66 °F,5 mph,Thu 4:13 pm,2026-12-03 11:13
+Saint-Denis,africa,Clear. Warm,77 °F,9 mph,Thu 8:13 pm,2026-12-03 11:13
+São Tomé,africa,Scattered clouds. Warm,88 °F,13 mph,Thu 4:13 pm,2026-12-03 11:13
+Timbuktu,africa,Sunny. Pleasantly warm,86 °F,14 mph,Thu 4:13 pm,2026-12-03 11:13
+Tripoli,africa,Overcast,"?
+Not available",22 mph,Thu 6:13 pm,2026-12-03 11:13
+Tunis,africa,Scattered clouds. Refreshingly cool,61 °F,8 mph,Thu 5:13 pm,2026-12-03 11:13
+Victoria,africa,Passing clouds. Warm,84 °F,7 mph,Thu 8:13 pm,2026-12-03 11:13
+Windhoek,africa,Pleasantly warm,80 °F,29 mph,Thu 6:13 pm,2026-12-03 11:13
+Yamoussoukro,africa,Scattered clouds. Warm,84 °F,8 mph,Thu 4:13 pm,2026-12-03 11:13
+Yaoundé,africa,Partly sunny. Warm,86 °F,5 mph,Thu 5:13 pm,2026-12-03 11:13
+Abu Dhabi,asia,Clear. Pleasantly warm,86 °F,7 mph,Thu 8:13 pm,2026-12-03 11:13
+Aden,asia,Passing clouds. Warm,84 °F,12 mph,Thu 7:13 pm,2026-12-03 11:13
+Agra,asia,Fog. Mild,71 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Ahmedgarh,asia,Fog. Cool,60 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Almaty,asia,Snow flurries. Ice fog,25 °F,3 mph,Thu 9:13 pm,2026-12-03 11:13
+Amman,asia,Rain. Partly cloudy,50 °F,9 mph,Thu 7:13 pm,2026-12-03 11:13
+Anadyr,asia,Passing clouds. Cold,11 °F,25 mph,Fri 4:13 am,2026-12-03 11:13
+Ankara,asia,Light rain. Passing clouds,37 °F,7 mph,Thu 7:13 pm,2026-12-03 11:13
+Aqtobe,asia,Clear. Frigid,1 °F,1 mph,Thu 9:13 pm,2026-12-03 11:13
+Ashgabat,asia,Snow showers. Low clouds,33 °F,2 mph,Thu 9:13 pm,2026-12-03 11:13
+Astana,asia,Snow flurries. Passing clouds,-6 °F,1 mph,Thu 9:13 pm,2026-12-03 11:13
+Baghdad,asia,,,,Thu 7:13 pm,2026-12-03 11:13
+Baku,asia,Overcast. Quite cool,43 °F,2 mph,Thu 8:13 pm,2026-12-03 11:13
+Balikpapan,asia,Overcast. Warm,83 °F,9 mph,Fri 12:13 am,2026-12-03 11:13
+Bandar Seri Begawan,asia,Passing clouds. Warm,79 °F,2 mph,Fri 12:13 am,2026-12-03 11:13
+Bandung,asia,Passing clouds. Warm,84 °F,3 mph,Thu 11:13 pm,2026-12-03 11:13
+Bangkok,asia,Passing clouds. Warm,86 °F,3 mph,Thu 11:13 pm,2026-12-03 11:13
+Beijing,asia,Clear. Chilly,36 °F,8 mph,Fri 12:13 am,2026-12-03 11:13
+Beirut,asia,Passing clouds. Cool,57 °F,3 mph,Thu 6:13 pm,2026-12-03 11:13
+Bengaluru,asia,Passing clouds. Mild,72 °F,7 mph,Thu 9:43 pm,2026-12-03 11:13
+Bhubaneshwar,asia,Fog. Mild,69 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Bishkek,asia,Overcast. Chilly,26 °F,2 mph,Thu 10:13 pm,2026-12-03 11:13
+Chelyabinsk,asia,Clear. Frigid,0 °F,1 mph,Thu 9:13 pm,2026-12-03 11:13
+Chennai,asia,Passing clouds. Warm,82 °F,12 mph,Thu 9:43 pm,2026-12-03 11:13
+Chita,asia,Clear. Frigid,3 °F,0 mph,Fri 1:13 am,2026-12-03 11:13
+Chongqing,asia,Fog. Cool,59 °F,6 mph,Fri 12:13 am,2026-12-03 11:13
+Colombo,asia,Sprinkles. Overcast,78 °F,2 mph,Thu 9:43 pm,2026-12-03 11:13
+Damascus,asia,Passing clouds. Cool,54 °F,23 mph,Thu 7:13 pm,2026-12-03 11:13
+Delhi,asia,Fog. Cool,60 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Denpasar,asia,Passing clouds. Warm,82 °F,2 mph,Fri 12:13 am,2026-12-03 11:13
+Dhaka,asia,Clear. Mild,71 °F,0 mph,Thu 10:13 pm,2026-12-03 11:13
+Dili,asia,Passing clouds. Warm,81 °F,4 mph,Fri 1:13 am,2026-12-03 11:13
+Doha,asia,Passing clouds. Warm,77 °F,13 mph,Thu 7:13 pm,2026-12-03 11:13
+Dubai,asia,Clear. Warm,84 °F,6 mph,Thu 8:13 pm,2026-12-03 11:13
+Dushanbe,asia,Fog. Cool,48 °F,1 mph,Thu 9:13 pm,2026-12-03 11:13
+Hanoi,asia,Passing clouds. Mild,75 °F,5 mph,Thu 11:13 pm,2026-12-03 11:13
+Ho Chi Minh,asia,Passing clouds. Warm,82 °F,2 mph,Thu 11:13 pm,2026-12-03 11:13
+Hong Kong,asia,Passing clouds. Warm,77 °F,10 mph,Fri 12:13 am,2026-12-03 11:13
+Hovd,asia,Clear. Cold,11 °F,2 mph,Thu 11:13 pm,2026-12-03 11:13
+Indore,asia,Passing clouds. Warm,77 °F,"?
+Not available",Thu 9:43 pm,2026-12-03 11:13
+Irkutsk,asia,Snow flurries. Overcast,14 °F,4 mph,Fri 12:13 am,2026-12-03 11:13
+Islamabad,asia,Passing clouds. Mild,66 °F,0 mph,Thu 9:13 pm,2026-12-03 11:13
+Istanbul,asia,Passing clouds. Quite cool,43 °F,20 mph,Thu 7:13 pm,2026-12-03 11:13
+Jakarta,asia,Overcast. Warm,83 °F,4 mph,Thu 11:13 pm,2026-12-03 11:13
+Jayapura,asia,Overcast. Warm,80 °F,0 mph,Fri 1:13 am,2026-12-03 11:13
+Jerusalem,asia,Quite cool,51 °F,"?
+Not available",Thu 6:13 pm,2026-12-03 11:13
+Kabul,asia,Scattered clouds. Refreshingly cool,59 °F,4 mph,Thu 8:43 pm,2026-12-03 11:13
+Karachi,asia,Haze. Mild,70 °F,7 mph,Thu 9:13 pm,2026-12-03 11:13
+Kathmandu,asia,Passing clouds. Cool,52 °F,3 mph,Thu 9:58 pm,2026-12-03 11:13
+Khatanga,asia,Overcast. Frigid,-3 °F,4 mph,Thu 11:13 pm,2026-12-03 11:13
+Kobe,asia,Partly cloudy. Cool,55 °F,16 mph,Fri 1:13 am,2026-12-03 11:13
+Kolkata,asia,Haze. Mild,73 °F,8 mph,Thu 9:43 pm,2026-12-03 11:13
+Komsomolsk-on-Amur,asia,Overcast. Frigid,-6 °F,2 mph,Fri 2:13 am,2026-12-03 11:13
+Krasnoyarsk,asia,Overcast. Frigid,-3 °F,7 mph,Thu 11:13 pm,2026-12-03 11:13
+Kuala Lumpur,asia,Passing clouds. Warm,77 °F,1 mph,Fri 12:13 am,2026-12-03 11:13
+Kuwait City,asia,Passing clouds. Mild,67 °F,29 mph,Thu 7:13 pm,2026-12-03 11:13
+Kyoto,asia,Partly cloudy. Cool,55 °F,16 mph,Fri 1:13 am,2026-12-03 11:13
+Lahore,asia,Fog. Cool,61 °F,0 mph,Thu 9:13 pm,2026-12-03 11:13
+Lhasa,asia,Passing clouds. Cool,52 °F,3 mph,Fri 12:13 am,2026-12-03 11:13
+Ludhiana,asia,Fog. Cool,60 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Madurai,asia,Fog. Warm,80 °F,18 mph,Thu 9:43 pm,2026-12-03 11:13
+Magadan,asia,Overcast. Frigid,7 °F,11 mph,Fri 3:13 am,2026-12-03 11:13
+Makassar,asia,Passing clouds. Warm,77 °F,2 mph,Fri 12:13 am,2026-12-03 11:13
+Makkah,asia,Clear. Warm,81 °F,14 mph,Thu 7:13 pm,2026-12-03 11:13
+Manado,asia,Passing clouds. Warm,77 °F,2 mph,Fri 12:13 am,2026-12-03 11:13
+Manama,asia,Passing clouds. Mild,75 °F,21 mph,Thu 7:13 pm,2026-12-03 11:13
+Manila,asia,Light rain. Overcast,78 °F,0 mph,Fri 12:13 am,2026-12-03 11:13
+Manokwari,asia,Passing clouds. Warm,80 °F,11 mph,Fri 1:13 am,2026-12-03 11:13
+Medina,asia,Clear. Mild,72 °F,3 mph,Thu 7:13 pm,2026-12-03 11:13
+Mumbai,asia,Haze. Warm,83 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Muscat,asia,Warm,79 °F,27 mph,Thu 8:13 pm,2026-12-03 11:13
+Nagoya,asia,Passing clouds. Cool,59 °F,33 mph,Fri 1:13 am,2026-12-03 11:13
+Naypyidaw,asia,Fog. Mild,70 °F,0 mph,Thu 10:43 pm,2026-12-03 11:13
+New Delhi,asia,Fog. Cool,60 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Nicosia,asia,Passing clouds. Cool,54 °F,9 mph,Thu 6:13 pm,2026-12-03 11:13
+Norilsk,asia,Light snow. Overcast,-9 °F,7 mph,Thu 11:13 pm,2026-12-03 11:13
+Novosibirsk,asia,Clear. Frigid,-9 °F,2 mph,Thu 11:13 pm,2026-12-03 11:13
+Nusantara,asia,Passing clouds. Warm,81 °F,7 mph,Fri 12:13 am,2026-12-03 11:13
+Omsk,asia,Passing clouds. Frigid,1 °F,4 mph,Thu 10:13 pm,2026-12-03 11:13
+Oral,asia,Light snow. Passing clouds,23 °F,10 mph,Thu 9:13 pm,2026-12-03 11:13
+Osaka,asia,Partly cloudy. Cool,55 °F,16 mph,Fri 1:13 am,2026-12-03 11:13
+Patna,asia,Fog. Mild,63 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Perm,asia,Light snow. Passing clouds,1 °F,1 mph,Thu 9:13 pm,2026-12-03 11:13
+Petropavlovsk-Kamchatsky,asia,Clear. Cold,18 °F,10 mph,Fri 4:13 am,2026-12-03 11:13
+Pevek,asia,Overcast. Frigid,-1 °F,11 mph,Fri 4:13 am,2026-12-03 11:13
+Phnom Penh,asia,Clear. Warm,77 °F,8 mph,Thu 11:13 pm,2026-12-03 11:13
+Pontianak,asia,Overcast. Warm,80 °F,2 mph,Thu 11:13 pm,2026-12-03 11:13
+Port-aux-Francais,asia,Quite cool,40 °F,34 mph,Thu 9:13 pm,2026-12-03 11:13
+Pune,asia,Passing clouds. Mild,71 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Pyongyang,asia,Clear. Chilly,33 °F,2 mph,Fri 1:13 am,2026-12-03 11:13
+Riyadh,asia,Clear. Mild,70 °F,10 mph,Thu 7:13 pm,2026-12-03 11:13
+Sana,asia,,,,Thu 7:13 pm,2026-12-03 11:13
+Sapporo,asia,Light snow. Overcast,36 °F,38 mph,Fri 1:13 am,2026-12-03 11:13
+Seoul,asia,Passing clouds. Chilly,34 °F,3 mph,Fri 1:13 am,2026-12-03 11:13
+Shanghai,asia,Passing clouds. Cool,61 °F,1 mph,Fri 12:13 am,2026-12-03 11:13
+Shenzhen,asia,Clear. Mild,75 °F,3 mph,Fri 12:13 am,2026-12-03 11:13
+Singapore,asia,Passing clouds. Warm,84 °F,5 mph,Fri 12:13 am,2026-12-03 11:13
+Srednekolymsk,asia,Extremely cold,-14 °F,7 mph,Fri 3:13 am,2026-12-03 11:13
+Sri Jayawardenepura Kotte,asia,Sprinkles. Overcast,78 °F,2 mph,Thu 9:43 pm,2026-12-03 11:13
+Surabaya,asia,Passing clouds. Warm,85 °F,7 mph,Thu 11:13 pm,2026-12-03 11:13
+Surat,asia,Clear. Mild,75 °F,3 mph,Thu 9:43 pm,2026-12-03 11:13
+Suzhou,asia,Passing clouds. Cool,61 °F,1 mph,Fri 12:13 am,2026-12-03 11:13
+Taipei,asia,Passing clouds. Mild,75 °F,17 mph,Fri 12:13 am,2026-12-03 11:13
+Tashkent,asia,Light rain. Low clouds,36 °F,2 mph,Thu 9:13 pm,2026-12-03 11:13
+Tbilisi,asia,Overcast. Chilly,39 °F,9 mph,Thu 8:13 pm,2026-12-03 11:13
+Tehran,asia,,,,Thu 7:43 pm,2026-12-03 11:13
+Tel Aviv,asia,Passing clouds. Cool,59 °F,9 mph,Thu 6:13 pm,2026-12-03 11:13
+Thimphu,asia,Passing clouds. Mild,72 °F,0 mph,Thu 10:13 pm,2026-12-03 11:13
+Thiruvananthapuram,asia,Drizzle. Fog,84 °F,3 mph,Thu 9:43 pm,2026-12-03 11:13
+Tiksi,asia,Light snow. Overcast,4 °F,2 mph,Fri 1:13 am,2026-12-03 11:13
+Tokyo,asia,Cool,60 °F,16 mph,Fri 1:13 am,2026-12-03 11:13
+Ufa,asia,Light snow. Ice fog,19 °F,6 mph,Thu 9:13 pm,2026-12-03 11:13
+Ulaanbaatar,asia,Passing clouds. Frigid,-8 °F,1 mph,Fri 12:13 am,2026-12-03 11:13
+Ürümqi,asia,Light snow. Passing clouds,27 °F,6 mph,Fri 12:13 am,2026-12-03 11:13
+Varanasi,asia,Fog. Mild,63 °F,0 mph,Thu 9:43 pm,2026-12-03 11:13
+Verkhoyansk,asia,Passing clouds. Extremely cold,-44 °F,0 mph,Fri 2:13 am,2026-12-03 11:13
+Vientiane,asia,Fog. Warm,79 °F,2 mph,Thu 11:13 pm,2026-12-03 11:13
+Vladivostok,asia,Clear. Cold,24 °F,16 mph,Fri 2:13 am,2026-12-03 11:13
+Yakutsk,asia,Clear. Extremely cold,-31 °F,3 mph,Fri 1:13 am,2026-12-03 11:13
+Yangon,asia,Passing clouds. Warm,79 °F,3 mph,Thu 10:43 pm,2026-12-03 11:13
+Yekaterinburg,asia,Ice fog. Frigid,-9 °F,1 mph,Thu 9:13 pm,2026-12-03 11:13
+Yerevan,asia,Chilly,30 °F,0 mph,Thu 8:13 pm,2026-12-03 11:13
+Yokohama,asia,Passing clouds. Refreshingly cool,61 °F,17 mph,Fri 1:13 am,2026-12-03 11:13
+Yuzhno-Sakhalinsk,asia,Clear. Cold,19 °F,10 mph,Fri 3:13 am,2026-12-03 11:13
+Adamstown,australasia,Passing clouds. Mild,69 °F,9 mph,Thu 8:13 am,2026-12-03 11:13
+Adelaide,australasia,Cool,64 °F,2 mph,Fri 2:43 am,2026-12-03 11:13
+Alice Springs,australasia,Clear. Mild,70 °F,0 mph,Fri 1:43 am,2026-12-03 11:13
+Alofi,australasia,Clear. Mild,64 °F,1 mph,Thu 5:13 am,2026-12-03 11:13
+Apia,australasia,Passing clouds. Warm,79 °F,7 mph,Fri 5:13 am,2026-12-03 11:13
+Arawa,australasia,Passing clouds. Warm,81 °F,0 mph,Fri 3:13 am,2026-12-03 11:13
+Atafu,australasia,Passing clouds. Mild,75 °F,9 mph,Fri 5:13 am,2026-12-03 11:13
+Auckland,australasia,Passing clouds. Mild,63 °F,15 mph,Fri 5:13 am,2026-12-03 11:13
+Baker Island,australasia,Passing clouds. Warm,83 °F,"?
+Not available",Thu 4:13 am,2026-12-03 11:13
+Bantam,australasia,Passing clouds. Warm,81 °F,14 mph,Thu 10:43 pm,2026-12-03 11:13
+Bowral,australasia,Pleasantly warm,85 °F,38 mph,Fri 3:13 am,2026-12-03 11:13
+Brisbane,australasia,Cool,69 °F,0 mph,Fri 2:13 am,2026-12-03 11:13
+Buka,australasia,Passing clouds. Warm,81 °F,0 mph,Fri 3:13 am,2026-12-03 11:13
+Cairns,australasia,Clear. Warm,79 °F,8 mph,Fri 2:13 am,2026-12-03 11:13
+Canberra,australasia,Clear. Mild,73 °F,12 mph,Fri 3:13 am,2026-12-03 11:13
+Chatham Islands,australasia,Mild,64 °F,85 mph,Fri 5:58 am,2026-12-03 11:13
+Christchurch,australasia,Clear. Cool,59 °F,7 mph,Fri 5:13 am,2026-12-03 11:13
+Colonia,australasia,Passing clouds. Warm,80 °F,8 mph,Fri 2:13 am,2026-12-03 11:13
+Darwin,australasia,Light rain. Passing clouds,79 °F,7 mph,Fri 1:43 am,2026-12-03 11:13
+Eucla,australasia,Cool,62 °F,11 mph,Fri 12:58 am,2026-12-03 11:13
+Fakaofo,australasia,Passing clouds. Warm,79 °F,7 mph,Fri 5:13 am,2026-12-03 11:13
+Funafuti,australasia,Passing clouds. Warm,81 °F,5 mph,Fri 4:13 am,2026-12-03 11:13
+Gambier Islands,australasia,Passing clouds. Mild,69 °F,9 mph,Thu 7:13 am,2026-12-03 11:13
+Gizo,australasia,Haze. Warm,84 °F,7 mph,Fri 3:13 am,2026-12-03 11:13
+Hobart,australasia,Passing clouds. Refreshingly cool,59 °F,15 mph,Fri 3:13 am,2026-12-03 11:13
+Honiara,australasia,Haze. Warm,79 °F,7 mph,Fri 3:13 am,2026-12-03 11:13
+Howland Island,australasia,Passing clouds. Warm,81 °F,5 mph,Thu 4:13 am,2026-12-03 11:13
+Johnston Atoll,australasia,Overcast. Mild,68 °F,5 mph,Thu 6:13 am,2026-12-03 11:13
+Kanton Island,australasia,Passing clouds. Warm,81 °F,5 mph,Fri 5:13 am,2026-12-03 11:13
+Kiama,australasia,Pleasantly warm,85 °F,38 mph,Fri 3:13 am,2026-12-03 11:13
+Kingston,australasia,Overcast. Mild,66 °F,8 mph,Fri 4:13 am,2026-12-03 11:13
+Kiritimati,australasia,Broken clouds. Warm,79 °F,6 mph,Fri 6:13 am,2026-12-03 11:13
+Kolonia,australasia,Sprinkles. Mostly cloudy,79 °F,0 mph,Fri 3:13 am,2026-12-03 11:13
+Koror,australasia,Partly cloudy. Warm,82 °F,5 mph,Fri 1:13 am,2026-12-03 11:13
+Kwajalein,australasia,Passing clouds. Warm,80 °F,10 mph,Fri 4:13 am,2026-12-03 11:13
+Labasa,australasia,Passing clouds. Mild,70 °F,0 mph,Fri 4:13 am,2026-12-03 11:13
+Lae,australasia,Warm,82 °F,"?
+Not available",Fri 2:13 am,2026-12-03 11:13
+Lautoka,australasia,Passing clouds. Mild,72 °F,3 mph,Fri 4:13 am,2026-12-03 11:13
+Levuka,australasia,Passing clouds. Mild,70 °F,0 mph,Fri 4:13 am,2026-12-03 11:13
+Lord Howe Island,australasia,Mild,70 °F,13 mph,Fri 3:13 am,2026-12-03 11:13
+Luganville,australasia,Mild,75 °F,0 mph,Fri 3:13 am,2026-12-03 11:13
+Majuro,australasia,Passing clouds. Warm,81 °F,8 mph,Fri 4:13 am,2026-12-03 11:13
+Mata-Utu,australasia,Partly cloudy. Warm,79 °F,6 mph,Fri 4:13 am,2026-12-03 11:13
+Melbourne,australasia,Clear. Cool,59 °F,6 mph,Fri 3:13 am,2026-12-03 11:13
+Melekeok,australasia,Passing clouds. Warm,82 °F,9 mph,Fri 1:13 am,2026-12-03 11:13
+Midway Atoll,australasia,Clear. Mild,66 °F,0 mph,Thu 5:13 am,2026-12-03 11:13
+Mount Hagen,australasia,Thunderstorms. Low clouds,80 °F,11 mph,Fri 2:13 am,2026-12-03 11:13
+Nadi,australasia,Passing clouds. Mild,72 °F,3 mph,Fri 4:13 am,2026-12-03 11:13
+Neiafu,australasia,Overcast. Mild,73 °F,7 mph,Fri 5:13 am,2026-12-03 11:13
+Ngerulmud,australasia,Passing clouds. Warm,82 °F,9 mph,Fri 1:13 am,2026-12-03 11:13
+Noumea,australasia,Mostly cloudy. Mild,73 °F,12 mph,Fri 3:13 am,2026-12-03 11:13
+Nuku'alofa,australasia,Passing clouds. Mild,73 °F,7 mph,Fri 5:13 am,2026-12-03 11:13
+Pago Pago,australasia,Overcast. Warm,77 °F,8 mph,Thu 5:13 am,2026-12-03 11:13
+Palikir,australasia,Sprinkles. Mostly cloudy,79 °F,0 mph,Fri 3:13 am,2026-12-03 11:13
+Palmerston North,australasia,Rain showers. Overcast,61 °F,25 mph,Fri 5:13 am,2026-12-03 11:13
+Pangai,australasia,Passing clouds. Mild,76 °F,13 mph,Fri 5:13 am,2026-12-03 11:13
+Papeete,australasia,Partly sunny. Mild,72 °F,3 mph,Thu 6:13 am,2026-12-03 11:13
+Perth,australasia,Clear. Mild,66 °F,7 mph,Fri 12:13 am,2026-12-03 11:13
+Port Moresby,australasia,Warm,82 °F,"?
+Not available",Fri 2:13 am,2026-12-03 11:13
+Port Vila,australasia,Drizzle. Mostly cloudy,77 °F,10 mph,Fri 3:13 am,2026-12-03 11:13
+Rabaul,australasia,Passing clouds. Warm,81 °F,0 mph,Fri 2:13 am,2026-12-03 11:13
+Rarotonga,australasia,Overcast. Mild,70 °F,2 mph,Thu 6:13 am,2026-12-03 11:13
+Rawaki,australasia,Passing clouds. Warm,79 °F,7 mph,Fri 5:13 am,2026-12-03 11:13
+Salelologa (Savai'i),australasia,Passing clouds. Mild,75 °F,9 mph,Fri 5:13 am,2026-12-03 11:13
+Suva,australasia,Passing clouds. Mild,69 °F,"?
+Not available",Fri 4:13 am,2026-12-03 11:13
+Sydney,australasia,Clear. Warm,81 °F,12 mph,Fri 3:13 am,2026-12-03 11:13
+Tabiteuea,australasia,Passing clouds. Warm,80 °F,"?
+Not available",Fri 4:13 am,2026-12-03 11:13
+Taiohae,australasia,Clear. Cold,11 °F,49 mph,Thu 6:43 am,2026-12-03 11:13
+Tarawa,australasia,Passing clouds. Warm,80 °F,"?
+Not available",Fri 4:13 am,2026-12-03 11:13
+Tauranga,australasia,Cool,60 °F,27 mph,Fri 5:13 am,2026-12-03 11:13
+Tennant Creek,australasia,Pleasantly warm,83 °F,0 mph,Fri 1:43 am,2026-12-03 11:13
+Traralgon,australasia,Cool,55 °F,13 mph,Fri 3:13 am,2026-12-03 11:13
+Vaitape (Bora Bora),australasia,Partly sunny. Mild,72 °F,3 mph,Thu 6:13 am,2026-12-03 11:13
+Wellington,australasia,Passing clouds. Mild,63 °F,23 mph,Fri 5:13 am,2026-12-03 11:13
+Weno,australasia,Mostly cloudy. Warm,81 °F,7 mph,Fri 2:13 am,2026-12-03 11:13
+Wollongong,australasia,Pleasantly warm,85 °F,38 mph,Fri 3:13 am,2026-12-03 11:13
+Yaren,australasia,Passing clouds. Warm,80 °F,"?
+Not available",Fri 4:13 am,2026-12-03 11:13
+Amsterdam,europe,Fog. Cool,46 °F,7 mph,Thu 5:13 pm,2026-12-03 11:13
+Andorra La Vella,europe,Sunny. Cool,54 °F,8 mph,Thu 5:13 pm,2026-12-03 11:13
+Athens,europe,Cool,49 °F,20 mph,Thu 6:13 pm,2026-12-03 11:13
+Barcelona,europe,Scattered clouds. Cool,61 °F,5 mph,Thu 5:13 pm,2026-12-03 11:13
+Belfast,europe,Passing clouds. Cool,46 °F,3 mph,Thu 4:13 pm,2026-12-03 11:13
+Belgrade,europe,Overcast. Cold,25 °F,3 mph,Thu 5:13 pm,2026-12-03 11:13
+Belushya Guba,europe,Overcast. Chilly,27 °F,27 mph,Thu 7:13 pm,2026-12-03 11:13
+Berlin,europe,Overcast. Quite cool,41 °F,6 mph,Thu 5:13 pm,2026-12-03 11:13
+Bern,europe,Clear. Chilly,36 °F,5 mph,Thu 5:13 pm,2026-12-03 11:13
+Bratislava,europe,Passing clouds. Cold,25 °F,7 mph,Thu 5:13 pm,2026-12-03 11:13
+Brussels,europe,Passing clouds. Cool,48 °F,3 mph,Thu 5:13 pm,2026-12-03 11:13
+Bucharest,europe,Clear. Chilly,32 °F,6 mph,Thu 6:13 pm,2026-12-03 11:13
+Budapest,europe,Ice fog. Cold,25 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Cardiff,europe,Mostly cloudy. Cool,46 °F,9 mph,Thu 4:13 pm,2026-12-03 11:13
+Chișinău,europe,Clear. Chilly,30 °F,9 mph,Thu 6:13 pm,2026-12-03 11:13
+Copenhagen,europe,Clear. Quite cool,41 °F,8 mph,Thu 5:13 pm,2026-12-03 11:13
+Dnipro,europe,Overcast. Chilly,27 °F,0 mph,Thu 6:13 pm,2026-12-03 11:13
+Douglas,europe,Scattered clouds. Cool,46 °F,15 mph,Thu 4:13 pm,2026-12-03 11:13
+Dublin,europe,Passing clouds. Cool,46 °F,6 mph,Thu 4:13 pm,2026-12-03 11:13
+Edinburgh,europe,Fog. Chilly,37 °F,2 mph,Thu 4:13 pm,2026-12-03 11:13
+Frankfurt,europe,Mostly cloudy. Quite cool,41 °F,5 mph,Thu 5:13 pm,2026-12-03 11:13
+Geneva,europe,Passing clouds. Quite cool,43 °F,1 mph,Thu 5:13 pm,2026-12-03 11:13
+Gibraltar,europe,Passing clouds. Mild,64 °F,17 mph,Thu 5:13 pm,2026-12-03 11:13
+Glasgow,europe,Fog. Quite cool,41 °F,3 mph,Thu 4:13 pm,2026-12-03 11:13
+Helsinki,europe,Passing clouds. Chilly,36 °F,12 mph,Thu 6:13 pm,2026-12-03 11:13
+Izhevsk,europe,Light snow. Overcast,16 °F,2 mph,Thu 8:13 pm,2026-12-03 11:13
+Kaliningrad,europe,Passing clouds. Chilly,39 °F,10 mph,Thu 6:13 pm,2026-12-03 11:13
+Kazan,europe,Clear. Cold,12 °F,8 mph,Thu 7:13 pm,2026-12-03 11:13
+Kemi,europe,Clear. Cold,21 °F,1 mph,Thu 6:13 pm,2026-12-03 11:13
+Kyiv,europe,Overcast. Chilly,29 °F,2 mph,Thu 6:13 pm,2026-12-03 11:13
+Lisbon,europe,Passing clouds. Cool,57 °F,6 mph,Thu 4:13 pm,2026-12-03 11:13
+Ljubljana,europe,Ice fog. Cold,23 °F,1 mph,Thu 5:13 pm,2026-12-03 11:13
+London,europe,More clouds than sun. Cool,52 °F,8 mph,Thu 4:13 pm,2026-12-03 11:13
+Longyearbyen,europe,Light snow. Broken clouds,32 °F,9 mph,Thu 5:13 pm,2026-12-03 11:13
+Luxembourg,europe,Drizzle. Fog,43 °F,6 mph,Thu 5:13 pm,2026-12-03 11:13
+Madrid,europe,Overcast. Cool,48 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Milan,europe,Light fog. Chilly,37 °F,3 mph,Thu 5:13 pm,2026-12-03 11:13
+Minsk,europe,Ice fog. Chilly,32 °F,13 mph,Thu 7:13 pm,2026-12-03 11:13
+Monaco,europe,Passing clouds. Cool,55 °F,3 mph,Thu 5:13 pm,2026-12-03 11:13
+Moscow,europe,Low clouds. Cold,21 °F,4 mph,Thu 7:13 pm,2026-12-03 11:13
+Murmansk,europe,Chilly,27 °F,1 mph,Thu 7:13 pm,2026-12-03 11:13
+Novgorod,europe,Light rain. Low clouds,33 °F,4 mph,Thu 7:13 pm,2026-12-03 11:13
+Odesa,europe,,,,Thu 6:13 pm,2026-12-03 11:13
+Oslo,europe,Clear. Quite cool,41 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Palma,europe,Passing clouds. Cool,59 °F,1 mph,Thu 5:13 pm,2026-12-03 11:13
+Paris,europe,Sunny. Cool,48 °F,1 mph,Thu 5:13 pm,2026-12-03 11:13
+Podgorica,europe,Clear. Cool,46 °F,1 mph,Thu 5:13 pm,2026-12-03 11:13
+Ponta Delgada,europe,Scattered clouds. Mild,66 °F,8 mph,Thu 3:13 pm,2026-12-03 11:13
+Prague,europe,Ice fog. Chilly,30 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Pristina,europe,Sunny. Chilly,39 °F,11 mph,Thu 5:13 pm,2026-12-03 11:13
+Reykjavik,europe,Broken clouds. Cool,46 °F,14 mph,Thu 4:13 pm,2026-12-03 11:13
+Riga,europe,Passing clouds. Chilly,39 °F,5 mph,Thu 6:13 pm,2026-12-03 11:13
+Rome,europe,Sunny. Refreshingly cool,55 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Rovaniemi,europe,Ice fog. Cold,19 °F,3 mph,Thu 6:13 pm,2026-12-03 11:13
+Saint Petersburg,europe,Mostly cloudy. Chilly,39 °F,15 mph,Thu 7:13 pm,2026-12-03 11:13
+Samara,europe,Light snow. Passing clouds,23 °F,8 mph,Thu 8:13 pm,2026-12-03 11:13
+San Marino,europe,Sunny. Quite cool,45 °F,7 mph,Thu 5:13 pm,2026-12-03 11:13
+Sarajevo,europe,Clear. Chilly,27 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Skopje,europe,Clear. Chilly,39 °F,9 mph,Thu 5:13 pm,2026-12-03 11:13
+Sofia,europe,Clear. Cold,24 °F,2 mph,Thu 6:13 pm,2026-12-03 11:13
+Stockholm,europe,Clear. Chilly,36 °F,6 mph,Thu 5:13 pm,2026-12-03 11:13
+Tallinn,europe,Passing clouds. Quite cool,41 °F,17 mph,Thu 6:13 pm,2026-12-03 11:13
+Tirana,europe,Clear. Cool,54 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Tórshavn,europe,Passing clouds. Cool,46 °F,17 mph,Thu 4:13 pm,2026-12-03 11:13
+Tromsø,europe,Scattered showers. Broken clouds,36 °F,16 mph,Thu 5:13 pm,2026-12-03 11:13
+Vaduz,europe,Low clouds. Chilly,37 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Valletta,europe,Passing clouds. Refreshingly cool,59 °F,8 mph,Thu 5:13 pm,2026-12-03 11:13
+Vatican City,europe,Sunny. Refreshingly cool,55 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Vienna,europe,Passing clouds. Cold,21 °F,8 mph,Thu 5:13 pm,2026-12-03 11:13
+Vilnius,europe,Fog. Chilly,37 °F,8 mph,Thu 6:13 pm,2026-12-03 11:13
+Warsaw,europe,Fog. Chilly,34 °F,8 mph,Thu 5:13 pm,2026-12-03 11:13
+Zagreb,europe,Clear. Cold,25 °F,6 mph,Thu 5:13 pm,2026-12-03 11:13
+Zürich,europe,Fog. Chilly,34 °F,2 mph,Thu 5:13 pm,2026-12-03 11:13
+Acapulco,namerica,Partly sunny. Warm,82 °F,7 mph,Thu 10:13 am,2026-12-03 11:13
+Adak,namerica,Passing clouds. Chilly,34 °F,9 mph,Thu 6:13 am,2026-12-03 11:13
+Aguascalientes,namerica,Sunny. Cool,61 °F,9 mph,Thu 10:13 am,2026-12-03 11:13
+Albuquerque,namerica,Passing clouds. Cool,45 °F,0 mph,Thu 9:13 am,2026-12-03 11:13
+Alert,namerica,Light snow. Partly sunny,-15 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Anchorage,namerica,Overcast. Chilly,26 °F,5 mph,Thu 7:13 am,2026-12-03 11:13
+Atlanta,namerica,Overcast. Cool,50 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Augusta,namerica,Sunny. Chilly,36 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Austin,namerica,Scattered clouds. Mild,72 °F,3 mph,Thu 10:13 am,2026-12-03 11:13
+Baker Lake,namerica,Overcast. Cold,12 °F,22 mph,Thu 10:13 am,2026-12-03 11:13
+Baltimore,namerica,Partly sunny. Cool,47 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Basse-Terre (Guadeloupe),namerica,Broken clouds. Warm,86 °F,15 mph,Thu 12:13 pm,2026-12-03 11:13
+Basseterre (St. Kitts),namerica,Passing clouds. Hot,90 °F,17 mph,Thu 12:13 pm,2026-12-03 11:13
+Belmopan,namerica,Scattered clouds. Warm,85 °F,13 mph,Thu 10:13 am,2026-12-03 11:13
+Billings,namerica,Scattered clouds. Chilly,27 °F,12 mph,Thu 9:13 am,2026-12-03 11:13
+Bismarck,namerica,Light snow. Ice fog,25 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Blanc-Sablon,namerica,Overcast. Cold,19 °F,16 mph,Thu 12:13 pm,2026-12-03 11:13
+Boise,namerica,Overcast. Quite cool,43 °F,14 mph,Thu 9:13 am,2026-12-03 11:13
+Boston,namerica,Scattered clouds. Cool,51 °F,13 mph,Thu 11:13 am,2026-12-03 11:13
+Bridgetown,namerica,Sprinkles. Broken clouds,81 °F,17 mph,Thu 12:13 pm,2026-12-03 11:13
+Calgary,namerica,Passing clouds. Chilly,34 °F,3 mph,Thu 10:13 am,2026-12-03 11:13
+Cancún,namerica,Scattered clouds. Warm,84 °F,15 mph,Thu 11:13 am,2026-12-03 11:13
+Castries,namerica,Passing clouds. Warm,86 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+Charleston,namerica,Partly sunny. Quite cool,42 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Cheyenne,namerica,Light snow. Fog,33 °F,12 mph,Thu 9:13 am,2026-12-03 11:13
+Chibougamau,namerica,Light rain. Fog,36 °F,9 mph,Thu 11:13 am,2026-12-03 11:13
+Chicago,namerica,Fog. Cool,52 °F,10 mph,Thu 10:13 am,2026-12-03 11:13
+Columbia,namerica,Sunny. Cool,51 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Columbus,namerica,Partly sunny. Cool,50 °F,10 mph,Thu 11:13 am,2026-12-03 11:13
+Concord,namerica,Sunny. Chilly,33 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Coral Harbour,namerica,Passing clouds. Frigid,-9 °F,2 mph,Thu 11:13 am,2026-12-03 11:13
+Dallas,namerica,Overcast. Cool,62 °F,3 mph,Thu 10:13 am,2026-12-03 11:13
+Denver,namerica,Light snow. Fog,33 °F,16 mph,Thu 9:13 am,2026-12-03 11:13
+Des Moines,namerica,Overcast. Cool,50 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Detroit,namerica,Sunny. Cool,51 °F,9 mph,Thu 11:13 am,2026-12-03 11:13
+Dover,namerica,Sunny. Cool,51 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Edmonton,namerica,Passing clouds. Cold,21 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Eureka,namerica,Snow flurries. Passing clouds,-9 °F,14 mph,Thu 11:13 am,2026-12-03 11:13
+Fairbanks,namerica,Clear. Frigid,-8 °F,3 mph,Thu 7:13 am,2026-12-03 11:13
+Fort-de-France,namerica,Scattered clouds. Warm,88 °F,17 mph,Thu 12:13 pm,2026-12-03 11:13
+George Town,namerica,Scattered clouds. Warm,88 °F,14 mph,Thu 11:13 am,2026-12-03 11:13
+Grise Fiord,namerica,Passing clouds. Frigid,-2 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Guadalajara,namerica,Sunny. Cool,61 °F,0 mph,Thu 10:13 am,2026-12-03 11:13
+Guatemala City,namerica,Passing clouds. Mild,72 °F,12 mph,Thu 10:13 am,2026-12-03 11:13
+Hagåtña,namerica,Passing clouds. Warm,82 °F,31 mph,Fri 2:13 am,2026-12-03 11:13
+Halifax,namerica,Broken clouds. Chilly,39 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+Hamilton,namerica,Scattered clouds. Mild,73 °F,7 mph,Thu 12:13 pm,2026-12-03 11:13
+Happy Valley-Goose Bay,namerica,Broken clouds. Cold,18 °F,8 mph,Thu 12:13 pm,2026-12-03 11:13
+Hartford,namerica,Sunny. Cool,51 °F,6 mph,Thu 11:13 am,2026-12-03 11:13
+Havana,namerica,Passing clouds. Warm,82 °F,9 mph,Thu 12:13 pm,2026-12-03 11:13
+Hermosillo,namerica,Sunny. Mild,66 °F,6 mph,Thu 9:13 am,2026-12-03 11:13
+Honolulu,namerica,Light rain. Mostly cloudy,71 °F,8 mph,Thu 6:13 am,2026-12-03 11:13
+Houston,namerica,Mostly cloudy. Warm,77 °F,21 mph,Thu 10:13 am,2026-12-03 11:13
+Indianapolis,namerica,Partly sunny. Cool,52 °F,25 mph,Thu 11:13 am,2026-12-03 11:13
+Inuvik,namerica,Snow flurries. Passing clouds,-17 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Jackson,namerica,Fog. Cool,56 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Juneau,namerica,Light rain. Mostly cloudy,38 °F,18 mph,Thu 7:13 am,2026-12-03 11:13
+Kansas City,namerica,Mostly cloudy. Cool,59 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Kingstown,namerica,Passing clouds. Warm,88 °F,18 mph,Thu 12:13 pm,2026-12-03 11:13
+Knoxville,namerica,Fog. Cool,52 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Kuujjuaq,namerica,Mostly cloudy. Cold,14 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Las Vegas,namerica,Partly sunny. Cool,49 °F,11 mph,Thu 8:13 am,2026-12-03 11:13
+Lincoln,namerica,Light rain. Fog,51 °F,9 mph,Thu 10:13 am,2026-12-03 11:13
+Little Rock,namerica,Overcast. Cool,52 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Los Angeles,namerica,Overcast. Cool,60 °F,3 mph,Thu 8:13 am,2026-12-03 11:13
+Louisville,namerica,Partly sunny. Cool,56 °F,7 mph,Thu 11:13 am,2026-12-03 11:13
+Madison,namerica,Fog. Cool,45 °F,0 mph,Thu 10:13 am,2026-12-03 11:13
+Managua,namerica,Scattered clouds. Warm,86 °F,14 mph,Thu 10:13 am,2026-12-03 11:13
+Mary's Harbour,namerica,Sunny. Cold,18 °F,7 mph,Thu 12:43 pm,2026-12-03 11:13
+Mazatlan,namerica,Passing clouds. Warm,77 °F,0 mph,Thu 9:13 am,2026-12-03 11:13
+Mexicali,namerica,Sunny. Cool,52 °F,0 mph,Thu 8:13 am,2026-12-03 11:13
+Mexico City,namerica,Sunny. Refreshingly cool,61 °F,0 mph,Thu 10:13 am,2026-12-03 11:13
+Miami,namerica,Partly sunny. Warm,83 °F,17 mph,Thu 11:13 am,2026-12-03 11:13
+Midland,namerica,Sunny. Cool,57 °F,17 mph,Thu 10:13 am,2026-12-03 11:13
+Milwaukee,namerica,Sunny. Cool,46 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Minneapolis,namerica,Partly sunny. Chilly,40 °F,20 mph,Thu 10:13 am,2026-12-03 11:13
+Montgomery,namerica,Overcast. Cool,61 °F,8 mph,Thu 10:13 am,2026-12-03 11:13
+Montpelier,namerica,Sunny. Chilly,31 °F,0 mph,Thu 11:13 am,2026-12-03 11:13
+Montréal,namerica,Scattered clouds. Quite cool,41 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Nashville,namerica,Passing clouds. Cool,55 °F,8 mph,Thu 10:13 am,2026-12-03 11:13
+Nassau,namerica,Passing clouds. Warm,84 °F,13 mph,Thu 11:13 am,2026-12-03 11:13
+New Orleans,namerica,Sunny. Mild,68 °F,10 mph,Thu 10:13 am,2026-12-03 11:13
+New York,namerica,Sunny. Cool,49 °F,"?
+Not available",Thu 11:13 am,2026-12-03 11:13
+Newark,namerica,Partly sunny. Cool,46 °F,6 mph,Thu 11:13 am,2026-12-03 11:13
+Oklahoma City,namerica,More clouds than sun. Cool,58 °F,16 mph,Thu 10:13 am,2026-12-03 11:13
+Orlando,namerica,Passing clouds. Mild,75 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Ottawa,namerica,Passing clouds. Quite cool,43 °F,10 mph,Thu 11:13 am,2026-12-03 11:13
+Panama,namerica,Scattered clouds. Warm,84 °F,9 mph,Thu 11:13 am,2026-12-03 11:13
+Pensacola,namerica,Fog. Mild,63 °F,12 mph,Thu 10:13 am,2026-12-03 11:13
+Philadelphia,namerica,Partly sunny. Cool,49 °F,6 mph,Thu 11:13 am,2026-12-03 11:13
+Phoenix,namerica,Scattered clouds. Cool,53 °F,0 mph,Thu 9:13 am,2026-12-03 11:13
+Pond Inlet,namerica,Overcast. Frigid,-4 °F,7 mph,Thu 11:13 am,2026-12-03 11:13
+Port-au-Prince,namerica,Passing clouds. Hot,91 °F,18 mph,Thu 11:13 am,2026-12-03 11:13
+Portland,namerica,Light rain. Overcast,44 °F,10 mph,Thu 8:13 am,2026-12-03 11:13
+Providence,namerica,Partly sunny. Cool,50 °F,14 mph,Thu 11:13 am,2026-12-03 11:13
+Québec,namerica,Broken clouds. Chilly,37 °F,7 mph,Thu 11:13 am,2026-12-03 11:13
+Raleigh,namerica,Partly sunny. Cool,54 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Rapid City,namerica,Sunny. Chilly,32 °F,5 mph,Thu 9:13 am,2026-12-03 11:13
+Regina,namerica,Ice fog. Cold,23 °F,14 mph,Thu 10:13 am,2026-12-03 11:13
+Resolute Bay,namerica,Snow flurries. Passing clouds,-2 °F,15 mph,Thu 10:13 am,2026-12-03 11:13
+Richmond,namerica,Partly sunny. Cool,51 °F,7 mph,Thu 11:13 am,2026-12-03 11:13
+Roseau,namerica,Sprinkles. Partly sunny,81 °F,3 mph,Thu 12:13 pm,2026-12-03 11:13
+Sacramento,namerica,Light rain. Overcast,50 °F,7 mph,Thu 8:13 am,2026-12-03 11:13
+Saint George's,namerica,Passing clouds. Warm,88 °F,16 mph,Thu 12:13 pm,2026-12-03 11:13
+Saint John (New Brunswick),namerica,Partly sunny. Quite cool,45 °F,15 mph,Thu 12:13 pm,2026-12-03 11:13
+Saint John's (Antigua),namerica,Scattered showers. Passing clouds,84 °F,16 mph,Thu 12:13 pm,2026-12-03 11:13
+Saint Paul,namerica,Sunny. Chilly,40 °F,7 mph,Thu 10:13 am,2026-12-03 11:13
+Salem,namerica,Mostly cloudy. Quite cool,44 °F,12 mph,Thu 8:13 am,2026-12-03 11:13
+Salt Lake City,namerica,Overcast. Quite cool,44 °F,3 mph,Thu 9:13 am,2026-12-03 11:13
+San Diego,namerica,Broken clouds. Cool,60 °F,7 mph,Thu 8:13 am,2026-12-03 11:13
+San Francisco,namerica,Light rain. Fog,55 °F,7 mph,Thu 8:13 am,2026-12-03 11:13
+San Jose (Costa Rica),namerica,Scattered clouds. Warm,81 °F,16 mph,Thu 10:13 am,2026-12-03 11:13
+San Jose (US-CA),namerica,Light rain. Mostly cloudy,53 °F,3 mph,Thu 8:13 am,2026-12-03 11:13
+San Juan,namerica,Scattered clouds. Warm,84 °F,15 mph,Thu 12:13 pm,2026-12-03 11:13
+San Salvador,namerica,Passing clouds. Warm,81 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Santo Domingo,namerica,Scattered clouds. Warm,86 °F,9 mph,Thu 12:13 pm,2026-12-03 11:13
+Seattle,namerica,Light rain. Overcast,45 °F,0 mph,Thu 8:13 am,2026-12-03 11:13
+Sioux Falls,namerica,Overcast. Quite cool,42 °F,10 mph,Thu 10:13 am,2026-12-03 11:13
+St. John's (Newfoundland),namerica,Scattered clouds. Chilly,34 °F,24 mph,Thu 12:43 pm,2026-12-03 11:13
+St. Louis,namerica,Partly sunny. Cool,56 °F,9 mph,Thu 10:13 am,2026-12-03 11:13
+Tegucigalpa,namerica,Partly sunny. Mild,73 °F,10 mph,Thu 10:13 am,2026-12-03 11:13
+Tijuana,namerica,Partly sunny. Cool,59 °F,5 mph,Thu 8:13 am,2026-12-03 11:13
+Topeka,namerica,Partly sunny. Cool,58 °F,15 mph,Thu 10:13 am,2026-12-03 11:13
+Toronto,namerica,Partly sunny. Cool,50 °F,9 mph,Thu 11:13 am,2026-12-03 11:13
+Unalaska,namerica,Light rain. Partly cloudy,37 °F,8 mph,Thu 7:13 am,2026-12-03 11:13
+Vancouver,namerica,Light rain. Overcast,43 °F,6 mph,Thu 9:13 am,2026-12-03 11:13
+Veracruz,namerica,Sunny. Warm,79 °F,3 mph,Thu 10:13 am,2026-12-03 11:13
+Wake Island,namerica,Mostly cloudy. Warm,80 °F,21 mph,Fri 4:13 am,2026-12-03 11:13
+Washington DC,namerica,Partly sunny. Cool,47 °F,8 mph,Thu 11:13 am,2026-12-03 11:13
+Whitehorse,namerica,Passing clouds. Cold,18 °F,3 mph,Thu 9:13 am,2026-12-03 11:13
+Winnipeg,namerica,Cold,24 °F,6 mph,Thu 11:13 am,2026-12-03 11:13
+Yellowknife,namerica,Light snow. Overcast,10 °F,6 mph,Thu 10:13 am,2026-12-03 11:13
+Ambato,samerica,Scattered clouds. Mild,66 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Antofagasta,samerica,Broken clouds. Warm,77 °F,8 mph,Thu 1:13 pm,2026-12-03 11:13
+Arauca,samerica,Sunny. Hot,90 °F,6 mph,Thu 11:13 am,2026-12-03 11:13
+Arequipa,samerica,Passing clouds. Mild,68 °F,10 mph,Thu 11:13 am,2026-12-03 11:13
+Artigas,samerica,Sunny. Mild,68 °F,15 mph,Thu 1:13 pm,2026-12-03 11:13
+Asuncion,samerica,Passing clouds. Warm,81 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Balsas,samerica,Partly sunny. Hot,90 °F,12 mph,Thu 1:13 pm,2026-12-03 11:13
+Barquisimeto,samerica,Passing clouds. Warm,82 °F,114 mph,Thu 12:13 pm,2026-12-03 11:13
+Barra do Garças,samerica,Passing clouds. Warm,88 °F,3 mph,Thu 1:13 pm,2026-12-03 11:13
+Barranquilla,samerica,Passing clouds. Warm,88 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Belém,samerica,Scattered clouds. Warm,86 °F,15 mph,Thu 1:13 pm,2026-12-03 11:13
+Belo Horizonte,samerica,Scattered showers. Broken clouds,84 °F,6 mph,Thu 1:13 pm,2026-12-03 11:13
+Boa Vista,samerica,Partly sunny. Extremely hot,93 °F,21 mph,Thu 12:13 pm,2026-12-03 11:13
+Bogota,samerica,Partly sunny. Mild,66 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Brasilia,samerica,Partly sunny. Warm,77 °F,21 mph,Thu 1:13 pm,2026-12-03 11:13
+Bucaramanga,samerica,Warm,77 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Buenos Aires,samerica,Passing clouds. Mild,66 °F,8 mph,Thu 1:13 pm,2026-12-03 11:13
+Cali,samerica,Scattered clouds. Warm,79 °F,2 mph,Thu 11:13 am,2026-12-03 11:13
+Callao,samerica,Overcast. Warm,84 °F,"?
+Not available",Thu 11:13 am,2026-12-03 11:13
+Campinas,samerica,Mostly cloudy. Mild,75 °F,21 mph,Thu 1:13 pm,2026-12-03 11:13
+Canelones,samerica,Passing clouds. Mild,66 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Caracas,samerica,Passing clouds. Warm,84 °F,3 mph,Thu 12:13 pm,2026-12-03 11:13
+Carlini Base,samerica,Overcast. Chilly,33 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Cartagena,samerica,Passing clouds. Hot,90 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Cayenne,samerica,Mostly cloudy. Warm,86 °F,16 mph,Thu 1:13 pm,2026-12-03 11:13
+Chaguanas,samerica,Passing clouds. Warm,88 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+Chankillo,samerica,Scattered clouds. Warm,82 °F,16 mph,Thu 11:13 am,2026-12-03 11:13
+Ciudad Bolívar,samerica,Passing clouds. Hot,90 °F,12 mph,Thu 12:13 pm,2026-12-03 11:13
+Ciudad del Este,samerica,Scattered clouds. Warm,79 °F,6 mph,Thu 1:13 pm,2026-12-03 11:13
+Ciudad Guayana,samerica,Scattered clouds. Warm,88 °F,27 mph,Thu 12:13 pm,2026-12-03 11:13
+Cobija,samerica,Partly sunny. Warm,82 °F,3 mph,Thu 12:13 pm,2026-12-03 11:13
+Cochabamba,samerica,Light rain. More clouds than sun,59 °F,3 mph,Thu 12:13 pm,2026-12-03 11:13
+Colonia del Sacramento,samerica,Passing clouds. Mild,64 °F,10 mph,Thu 1:13 pm,2026-12-03 11:13
+Córdoba,samerica,Overcast. Mild,67 °F,16 mph,Thu 1:13 pm,2026-12-03 11:13
+Criciúma,samerica,Partly sunny. Mild,71 °F,34 mph,Thu 1:13 pm,2026-12-03 11:13
+Cúcuta,samerica,Broken clouds. Warm,86 °F,6 mph,Thu 11:13 am,2026-12-03 11:13
+Cuenca,samerica,Scattered clouds. Mild,64 °F,2 mph,Thu 11:13 am,2026-12-03 11:13
+Curitiba,samerica,Drizzle. Mostly cloudy,61 °F,8 mph,Thu 1:13 pm,2026-12-03 11:13
+Durazno,samerica,Passing clouds. Mild,68 °F,8 mph,Thu 1:13 pm,2026-12-03 11:13
+Easter Island,samerica,Broken clouds. Mild,75 °F,17 mph,Thu 11:13 am,2026-12-03 11:13
+Encarnación,samerica,Partly sunny. Warm,77 °F,16 mph,Thu 1:13 pm,2026-12-03 11:13
+Esmeraldas,samerica,Passing clouds. Warm,86 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Esperanza Base,samerica,Passing clouds. Chilly,37 °F,13 mph,Thu 1:13 pm,2026-12-03 11:13
+Fernando de Noronha,samerica,Scattered clouds. Warm,88 °F,15 mph,Thu 2:13 pm,2026-12-03 11:13
+Florencia,samerica,Scattered clouds. Warm,84 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Florida,samerica,Passing clouds. Mild,66 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Fortaleza,samerica,Passing clouds. Hot,90 °F,17 mph,Thu 1:13 pm,2026-12-03 11:13
+Foz do Iguaçu,samerica,Scattered clouds. Warm,79 °F,6 mph,Thu 1:13 pm,2026-12-03 11:13
+Fray Bentos,samerica,Sunny. Mild,67 °F,11 mph,Thu 1:13 pm,2026-12-03 11:13
+Fuerte Olimpo,samerica,Low clouds. Mild,73 °F,7 mph,Thu 1:13 pm,2026-12-03 11:13
+Galapagos Islands,samerica,Passing clouds. Warm,86 °F,5 mph,Thu 10:13 am,2026-12-03 11:13
+Georgetown,samerica,Partly sunny. Warm,87 °F,9 mph,Thu 12:13 pm,2026-12-03 11:13
+Goiânia,samerica,Overcast. Warm,81 °F,4 mph,Thu 1:13 pm,2026-12-03 11:13
+Gualeguaychú,samerica,Sunny. Mild,67 °F,11 mph,Thu 1:13 pm,2026-12-03 11:13
+Guarulhos,samerica,Mostly cloudy. Mild,68 °F,7 mph,Thu 1:13 pm,2026-12-03 11:13
+Guayaquil,samerica,Scattered clouds. Warm,88 °F,7 mph,Thu 11:13 am,2026-12-03 11:13
+Gustavia,samerica,Scattered showers. Scattered clouds,86 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+Ibarra,samerica,Partly sunny. Mild,64 °F,"?
+Not available",Thu 11:13 am,2026-12-03 11:13
+Imperatriz,samerica,Partly sunny. Hot,90 °F,12 mph,Thu 1:13 pm,2026-12-03 11:13
+Inírida,samerica,Clear. Hot,90 °F,12 mph,Thu 11:13 am,2026-12-03 11:13
+Iquitos,samerica,Scattered clouds. Warm,86 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+La Paz,samerica,Light rain. Low clouds,45 °F,"?
+Not available",Thu 12:13 pm,2026-12-03 11:13
+La Plata,samerica,Sunny. Mild,69 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Lima,samerica,Overcast. Warm,84 °F,"?
+Not available",Thu 11:13 am,2026-12-03 11:13
+Linden,samerica,Partly sunny. Hot,91 °F,12 mph,Thu 12:13 pm,2026-12-03 11:13
+Loja,samerica,Scattered clouds. Mild,64 °F,2 mph,Thu 11:13 am,2026-12-03 11:13
+Maceió,samerica,Scattered clouds. Warm,88 °F,16 mph,Thu 1:13 pm,2026-12-03 11:13
+Machu Picchu Pueblo,samerica,Broken clouds. Mild,64 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Maldonado,samerica,Partly sunny. Mild,66 °F,15 mph,Thu 1:13 pm,2026-12-03 11:13
+Manaus,samerica,Scattered showers. Partly sunny,79 °F,2 mph,Thu 12:13 pm,2026-12-03 11:13
+Manizales,samerica,Scattered clouds. Warm,77 °F,5 mph,Thu 11:13 am,2026-12-03 11:13
+Mar del Plata,samerica,Scattered clouds. Mild,65 °F,20 mph,Thu 1:13 pm,2026-12-03 11:13
+Maracaibo,samerica,Partly sunny. Warm,84 °F,2 mph,Thu 12:13 pm,2026-12-03 11:13
+Maracay,samerica,Scattered clouds. Hot,90 °F,"?
+Not available",Thu 12:13 pm,2026-12-03 11:13
+Marambio Base,samerica,Low clouds. Chilly,30 °F,27 mph,Thu 1:13 pm,2026-12-03 11:13
+Marigot,samerica,Scattered showers. Scattered clouds,86 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+Maturín,samerica,,,,Thu 12:13 pm,2026-12-03 11:13
+Medellin,samerica,Partly sunny. Mild,63 °F,1 mph,Thu 11:13 am,2026-12-03 11:13
+Melo,samerica,Sunny. Mild,63 °F,5 mph,Thu 1:13 pm,2026-12-03 11:13
+Mendoza,samerica,Scattered clouds. Mild,66 °F,7 mph,Thu 1:13 pm,2026-12-03 11:13
+Mercedes,samerica,Sunny. Mild,67 °F,11 mph,Thu 1:13 pm,2026-12-03 11:13
+Minas,samerica,Partly sunny. Mild,66 °F,15 mph,Thu 1:13 pm,2026-12-03 11:13
+Mitú,samerica,Low clouds. Warm,83 °F,11 mph,Thu 11:13 am,2026-12-03 11:13
+Montería,samerica,Scattered clouds. Hot,89 °F,4 mph,Thu 11:13 am,2026-12-03 11:13
+Montevideo,samerica,Passing clouds. Mild,66 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Natal,samerica,Partly sunny. Hot,88 °F,27 mph,Thu 1:13 pm,2026-12-03 11:13
+Neuquén,samerica,Sunny. Pleasantly warm,77 °F,18 mph,Thu 1:13 pm,2026-12-03 11:13
+New Amsterdam,samerica,Partly sunny. Hot,89 °F,7 mph,Thu 12:13 pm,2026-12-03 11:13
+Nieuw Nickerie,samerica,Scattered clouds. Warm,87 °F,25 mph,Thu 1:13 pm,2026-12-03 11:13
+Niterói,samerica,Light rain. Fog,73 °F,7 mph,Thu 1:13 pm,2026-12-03 11:13
+Paramaribo,samerica,Partly sunny. Hot,91 °F,22 mph,Thu 1:13 pm,2026-12-03 11:13
+Paysandú,samerica,Passing clouds. Mild,66 °F,8 mph,Thu 1:13 pm,2026-12-03 11:13
+Pedro Juan Caballero,samerica,Partly sunny. Mild,73 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Pereira,samerica,Scattered clouds. Mild,76 °F,4 mph,Thu 11:13 am,2026-12-03 11:13
+Petrópolis,samerica,Light rain. Fog,75 °F,8 mph,Thu 1:13 pm,2026-12-03 11:13
+Philipsburg,samerica,Scattered showers. Scattered clouds,86 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+Pirassununga,samerica,Broken clouds. Warm,82 °F,6 mph,Thu 1:13 pm,2026-12-03 11:13
+Popayán,samerica,Scattered clouds. Warm,79 °F,2 mph,Thu 11:13 am,2026-12-03 11:13
+Port of Spain,samerica,Passing clouds. Warm,88 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+Porto Alegre,samerica,Partly sunny. Mild,73 °F,10 mph,Thu 1:13 pm,2026-12-03 11:13
+Porto Velho,samerica,Light rain. Partly sunny,81 °F,5 mph,Thu 12:13 pm,2026-12-03 11:13
+Portoviejo,samerica,Scattered clouds. Warm,88 °F,7 mph,Thu 11:13 am,2026-12-03 11:13
+Puerto Ayacucho,samerica,,,,Thu 12:13 pm,2026-12-03 11:13
+Punta Arenas,samerica,Sunny. Cool,55 °F,28 mph,Thu 1:13 pm,2026-12-03 11:13
+Puyo,samerica,Scattered clouds. Mild,66 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Quito,samerica,Scattered clouds. Cool,61 °F,6 mph,Thu 11:13 am,2026-12-03 11:13
+Rawson,samerica,Passing clouds. Pleasantly warm,78 °F,22 mph,Thu 1:13 pm,2026-12-03 11:13
+Recife,samerica,Scattered clouds. Warm,88 °F,12 mph,Thu 1:13 pm,2026-12-03 11:13
+Riberalta,samerica,Rain showers. Broken clouds,84 °F,6 mph,Thu 12:13 pm,2026-12-03 11:13
+Rio Branco,samerica,Broken clouds. Warm,84 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Rio de Janeiro,samerica,Light rain. Fog,73 °F,7 mph,Thu 1:13 pm,2026-12-03 11:13
+Rivera,samerica,Sunny. Mild,63 °F,5 mph,Thu 1:13 pm,2026-12-03 11:13
+Rocha,samerica,Partly sunny. Mild,66 °F,15 mph,Thu 1:13 pm,2026-12-03 11:13
+Rosario,samerica,Scattered clouds. Mild,66 °F,7 mph,Thu 1:13 pm,2026-12-03 11:13
+Saint-Laurent-du-Maroni,samerica,Scattered clouds. Hot,90 °F,17 mph,Thu 1:13 pm,2026-12-03 11:13
+Salta,samerica,Scattered showers. Overcast,63 °F,12 mph,Thu 1:13 pm,2026-12-03 11:13
+Salto,samerica,Overcast. Mild,67 °F,13 mph,Thu 1:13 pm,2026-12-03 11:13
+Salvador,samerica,Scattered clouds. Warm,88 °F,21 mph,Thu 1:13 pm,2026-12-03 11:13
+San Fernando,samerica,Passing clouds. Warm,88 °F,14 mph,Thu 12:13 pm,2026-12-03 11:13
+San Fernando de Apure,samerica,,,,Thu 12:13 pm,2026-12-03 11:13
+San Ignacio de Velasco,samerica,Mostly cloudy. Mild,70 °F,9 mph,Thu 12:13 pm,2026-12-03 11:13
+San José de Mayo,samerica,Passing clouds. Mild,66 °F,9 mph,Thu 1:13 pm,2026-12-03 11:13
+Santa Cruz,samerica,Light rain. Mostly cloudy,70 °F,15 mph,Thu 12:13 pm,2026-12-03 11:13
+Santa Fe,samerica,Overcast. Mild,67 °F,13 mph,Thu 1:13 pm,2026-12-03 11:13
+Santarém,samerica,Scattered clouds. Extremely hot,93 °F,22 mph,Thu 1:13 pm,2026-12-03 11:13
+Santiago,samerica,Sunny. Warm,81 °F,14 mph,Thu 1:13 pm,2026-12-03 11:13
+Santos,samerica,Low clouds. Mild,64 °F,14 mph,Thu 1:13 pm,2026-12-03 11:13
+São Félix do Xingu,samerica,Broken clouds. Warm,81 °F,6 mph,Thu 1:13 pm,2026-12-03 11:13
+São Paulo,samerica,Low clouds. Mild,64 °F,14 mph,Thu 1:13 pm,2026-12-03 11:13
+Scarborough,samerica,Passing clouds. Warm,86 °F,16 mph,Thu 12:13 pm,2026-12-03 11:13
+Sincelejo,samerica,Scattered clouds. Warm,86 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Stanley,samerica,Partly sunny. Quite cool,43 °F,21 mph,Thu 1:13 pm,2026-12-03 11:13
+Sucre,samerica,,,,Thu 12:13 pm,2026-12-03 11:13
+Tacuarembó,samerica,Sunny. Mild,63 °F,5 mph,Thu 1:13 pm,2026-12-03 11:13
+Tandil,samerica,Passing clouds. Mild,68 °F,20 mph,Thu 1:13 pm,2026-12-03 11:13
+Trinidad,samerica,Passing clouds. Mild,68 °F,8 mph,Thu 1:13 pm,2026-12-03 11:13
+Trujillo,samerica,Passing clouds. Warm,82 °F,13 mph,Thu 11:13 am,2026-12-03 11:13
+Tucumán,samerica,Overcast. Cool,61 °F,2 mph,Thu 1:13 pm,2026-12-03 11:13
+Valencia,samerica,Scattered clouds. Hot,90 °F,"?
+Not available",Thu 12:13 pm,2026-12-03 11:13
+Valparaíso,samerica,Sunny. Warm,81 °F,14 mph,Thu 1:13 pm,2026-12-03 11:13
+Villavicencio,samerica,Partly sunny. Mild,66 °F,3 mph,Thu 11:13 am,2026-12-03 11:13
+Viña del Mar,samerica,Sunny. Warm,81 °F,14 mph,Thu 1:13 pm,2026-12-03 11:13
+Vitória,samerica,Overcast. Mild,70 °F,13 mph,Thu 1:13 pm,2026-12-03 11:13
