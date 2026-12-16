@@ -4,7 +4,9 @@ Code the Dream, Python 100 web scraping capstone.
 
 **Question:** How does current temperature relate to the local time of day in cities around the world?
 
-The project scrapes current weather for world cities, cleans the data, stores it in a SQLite database, and (in a later week) shows it in a Streamlit dashboard.
+The project scrapes current weather for world cities, cleans the data, stores it in a SQLite database, and shows it in an interactive Streamlit dashboard.
+
+![Dashboard screenshot](images/dashboard.png)
 
 ## Data source and ethics
 
@@ -42,6 +44,11 @@ Google Chrome must be installed. WebDriver Manager downloads the matching driver
    python load_weather_db.py
    ```
    Creates `data/weather.db` with two tables, `raw_weather` and `clean_weather`, one for each CSV. It prints the row count of each table and a sample query: the warmest cities where it is currently afternoon. The database is rebuilt from the CSVs on every run, so it is not stored in the repo.
+4. Open the dashboard:
+   ```
+   streamlit run streamlit_app.py
+   ```
+   Opens at http://localhost:8501. Use the sidebar to filter by continent and temperature range; all charts update to match. Stop it with Ctrl + C in the terminal.
 
 ## Cleaning steps
 
@@ -61,4 +68,7 @@ Google Chrome must be installed. WebDriver Manager downloads the matching driver
 | `data/clean_weather.csv` | Cleaned data (created by the cleaning script) |
 | `load_weather_db.py` | Loads both CSVs into SQLite tables and runs a sample query |
 | `data/weather.db` | SQLite database (created by the loader, not committed) |
+| `streamlit_app.py` | Streamlit dashboard that reads `clean_weather` from the database |
+| `.streamlit/config.toml` | Dashboard color theme |
+| `images/dashboard.png` | Dashboard screenshot used in this README |
 | `requirements.txt` | Python packages |
